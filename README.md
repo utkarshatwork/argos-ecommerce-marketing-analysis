@@ -15,7 +15,7 @@
 ---
 
 <p align="center">
-  📄 <a href="https://github.com/utkarshisatwork/argos-ecommerce-marketing-analysis/raw/main/docs/Argos_Marketing_Analysis_Report.pdf"><strong>Download Full Project Report (PDF)</strong></a>
+  📄 <a href="https://github.com/utkarshatwork/argos-ecommerce-marketing-analysis/raw/main/docs/Argos_Marketing_Analysis_Report.pdf"><strong>Download Full Project Report (PDF)</strong></a>
 </p>
 
 ## Table of Contents
@@ -38,7 +38,7 @@
 
 An end-to-end e-commerce marketing analysis for Argos, a UK-based retailer,
 covering 4.5 years of transactional and behavioural data from January 2020 to
-June 2024. The project follows a complete analytical pipeline — data preparation
+June 2024. The project follows a complete analytical pipeline: data preparation
 and view creation in MySQL, exploratory analysis and visualisation in Python, and
 an interactive four-page business intelligence report built in Power BI.
 
@@ -61,8 +61,10 @@ to answer:
 - **6 raw source tables:** `customers`, `sessions`, `events`, `orders`, `order_items`, `products`
 - **4 master analytical views built in MySQL:** `customer_master`, `cohort_base`, `funnel_base`, `rfm_base`
 - **19 CSV files exported** from SQL and used as inputs for Python and Power BI
-- **Analysis period:** January 2020 – June 2024
+- **Analysis period:** January 2020 to June 2024
 - **Scale:** 20,000 customers · 92,369 sessions · 584,805 events · 25,716 orders · 1,197 products
+
+## Project Structure
 
 ## Project Structure
 
@@ -112,15 +114,15 @@ argos-ecommerce-marketing-analysis/
   `country_region`, `session_month`), and export of 19 analytical CSV files for downstream use
 
 - **Funnel Analysis** - session-level conversion rate measurement across four stages
-  (page view → add to cart → checkout → purchase), segmented by device and acquisition
+  (page view -> add to cart -> checkout -> purchase), segmented by device and acquisition
   source to identify the highest-impact drop-off points and worst-performing device-channel
   combinations
 
 - **Cohort Retention Analysis** - customers grouped by first purchase month into 54 monthly
-  cohorts, with cumulative retention tracked across periods 1–53 using a self-join methodology.
+  cohorts, with cumulative retention tracked across periods 1 to 53 using a self-join methodology.
   M1, M3, M6, and M12 benchmark rates calculated for every cohort and averaged across all 54
 
-- **RFM Segmentation** - every purchasing customer scored 1–5 on Recency, Frequency, and
+- **RFM Segmentation** - every purchasing customer scored 1 to 5 on Recency, Frequency, and
   Monetary dimensions using NTILE quintile scoring in SQL, then assigned to one of six named
   business segments (Champions, Loyal Customers, Potential Loyalists, At Risk,
   Cannot Lose Them, Lost) based on score combination rules
@@ -132,41 +134,41 @@ argos-ecommerce-marketing-analysis/
 ## Key Insights
 
 - **£2,711,160 total revenue** generated across 25,716 orders from 14,505 purchasing
-  customers over 4.5 years — with a rolling revenue trend that is entirely flat,
+  customers over 4.5 years. The rolling revenue trend is entirely flat,
   confirming the business has not grown meaningfully since January 2020
 
-- **27.84% overall session-to-purchase CVR** has not improved across 54 months —
-  the CVR plateau represents an untapped CRO opportunity worth an estimated 2,800+
+- **27.84% overall session-to-purchase CVR** has not improved across 54 months.
+  The CVR plateau represents an untapped CRO opportunity worth an estimated 2,800+
   additional purchases per 3 percentage point improvement
 
-- **58.95% cart abandonment rate** is the single largest revenue leakage point —
-  over half of all customers who add to cart never complete a purchase.
+- **58.95% cart abandonment rate** is the single largest revenue leakage point.
+  Over half of all customers who add to cart never complete a purchase.
   Tablet + Email is the worst combination at **63.28% cart abandonment**
 
 - **Referral** is the highest-converting acquisition source at **28.64% CVR** and
-  also produces the most loyal customers at **13.94% M6 retention** — the only
+  also produces the most loyal customers at **13.94% M6 retention**, the only
   channel that leads on both conversion and retention simultaneously
 
-- **51.13% repeat purchase rate** with average M12 retention of **21.94%** —
-  customers who return once keep returning, making the first repeat purchase
+- **51.13% repeat purchase rate** with average M12 retention of **21.94%**.
+  Customers who return once keep returning, making the first repeat purchase
   the single most important retention intervention point (M1 at just 2.14%)
 
 - **Champions + Loyal Customers generate 57.03% of total revenue** from only
-  34.84% of the customer base — confirming extreme revenue concentration
+  34.84% of the customer base, confirming extreme revenue concentration
   in the top two segments
 
 - **Cannot Lose Them segment: £366 average revenue per customer, 1,072 days
-  since last purchase** — near-Champion spending profiles completely silent
+  since last purchase.** Near-Champion spending profiles completely silent
   for nearly 3 years, representing the highest-ROI reactivation opportunity
   in the entire customer base
 
-- **Lost segment: 36.14% of all customers, only 21.18% of revenue** — the
+- **Lost segment: 36.14% of all customers, only 21.18% of revenue.** The
   largest segment by headcount generating the lowest revenue per customer,
   signalling severe misallocation risk if retention spend is distributed evenly
 
 ## Results and Conclusion
 
-The analysis reveals a business generating stable but stagnant revenue — £2.71M
+The analysis reveals a business generating stable but stagnant revenue. £2.71M
 across 4.5 years with no meaningful growth trend. The flat CVR and flat revenue
 line confirm that neither conversion optimisation nor customer acquisition has
 improved materially in this period. The primary growth levers are not acquisition
@@ -179,9 +181,9 @@ aligned to the cart experience could recover significant revenue from the
 Tablet + Email combination which currently loses 63.28% of cart sessions.
 
 The RFM analysis identifies the Cannot Lose Them segment as the single most
-urgent CRM action — 738 customers with near-Champion revenue profiles absent
-for nearly three years. A targeted win-back campaign for this segment, combined
-with a post-purchase onboarding sequence for new customers to address the
+urgent CRM action. 738 customers with near-Champion revenue profiles have been
+absent for nearly three years. A targeted win-back campaign for this segment,
+combined with a post-purchase onboarding sequence for new customers to address the
 critically low 2.14% M1 retention rate, would represent the highest expected
 return on CRM investment across the entire customer base.
 
@@ -195,18 +197,15 @@ return on CRM investment across the entire customer base.
 1. Install MySQL and MySQL Workbench if not already installed
 2. Open MySQL Workbench and create a new connection to your local server
 3. Run scripts in order from `sql/`:
-   - `01_setup_and_base_tables.sql` — creates the database, all tables, derived columns, and 4 analytical views
-   - `02_funnel.sql` — funnel CVR and abandonment analysis
-   - `03_cohort.sql` — cohort retention matrix and benchmarks
-   - `04_rfm.sql` — RFM scoring and segment profiling
+   - `01_setup_and_base_tables.sql` - creates the database, all tables, derived columns, and 4 analytical views
+   - `02_funnel.sql` - funnel CVR and abandonment analysis
+   - `03_cohort.sql` - cohort retention matrix and benchmarks
+   - `04_rfm.sql` - RFM scoring and segment profiling
 4. After running each SQL file, export the results as CSVs to `data/outputs/` as specified in each file's NEXT STEPS comment
 
 ### Python
 1. Clone the repository
-2. Install dependencies:
-   ```
-   pip install pandas matplotlib seaborn jupyter
-   ```
+2. Install dependencies
 3. Open Jupyter Notebook or JupyterLab
 4. Run notebooks in order from `notebooks/`:
    - `01_etl_and_setup.ipynb`
@@ -226,4 +225,4 @@ return on CRM investment across the entire customer base.
 **Utkarsh Pandey**<br>
 Data Analyst
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github&logoColor=white)](https://github.com/utkarshisatwork)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github&logoColor=white)](https://github.com/utkarshatwork)
