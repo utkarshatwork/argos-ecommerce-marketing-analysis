@@ -1,0 +1,37 @@
+segment,acquisition_source,customer_count,pct_of_total
+"At Risk",organic,670,4.62
+"At Risk",direct,502,3.46
+"At Risk",paid,263,1.81
+"At Risk",social,232,1.60
+"At Risk",email,194,1.34
+"At Risk",referral,160,1.10
+"Cannot Lose Them",organic,260,1.79
+"Cannot Lose Them",direct,204,1.41
+"Cannot Lose Them",paid,83,0.57
+"Cannot Lose Them",social,83,0.57
+"Cannot Lose Them",referral,68,0.47
+"Cannot Lose Them",email,59,0.41
+Champions,organic,452,3.12
+Champions,direct,335,2.31
+Champions,paid,172,1.19
+Champions,social,154,1.06
+Champions,email,132,0.91
+Champions,referral,106,0.73
+Lost,organic,1711,11.80
+Lost,direct,1252,8.63
+Lost,social,655,4.52
+Lost,paid,649,4.47
+Lost,email,484,3.34
+Lost,referral,458,3.16
+"Loyal Customers",organic,1254,8.65
+"Loyal Customers",direct,937,6.46
+"Loyal Customers",paid,459,3.16
+"Loyal Customers",social,436,3.01
+"Loyal Customers",email,352,2.43
+"Loyal Customers",referral,324,2.23
+"Potential Loyalists",organic,520,3.58
+"Potential Loyalists",direct,340,2.34
+"Potential Loyalists",social,163,1.12
+"Potential Loyalists",paid,152,1.05
+"Potential Loyalists",email,119,0.82
+"Potential Loyalists",referral,111,0.77

@@ -1,0 +1,47 @@
+<svg width="900" height="180" viewBox="0 0 900 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Argos E-Commerce Marketing Analysis">
+
+  <!-- Background -->
+  <rect width="900" height="180" fill="#ED1C24" rx="12"/>
+
+  <!-- Subtle diagonal stripe overlay for texture -->
+  <rect x="0" y="0" width="900" height="180" fill="url(#stripes)" rx="12" opacity="0.06"/>
+  <defs>
+    <pattern id="stripes" patternUnits="userSpaceOnUse" width="20" height="20" patternTransform="rotate(45)">
+      <rect width="10" height="20" fill="#ffffff"/>
+    </pattern>
+  </defs>
+
+  <!-- Left white accent bar -->
+  <rect x="0" y="0" width="8" height="180" fill="#ffffff" rx="12" opacity="0.9"/>
+
+  <!-- ARGOS wordmark -->
+  <text x="48" y="75" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="900" fill="#ffffff" letter-spacing="6" opacity="1">ARGOS</text>
+
+  <!-- Project title -->
+  <text x="50" y="112" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#ffffff" letter-spacing="1" opacity="0.92">E-Commerce Marketing Analysis</text>
+
+  <!-- Subtitle / tagline -->
+  <text x="50" y="142" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="300" fill="#ffffff" letter-spacing="0.5" opacity="0.75">SQL  ·  Python  ·  Power BI  ·  January 2020 – June 2024</text>
+
+  <!-- Right side pill tags -->
+  <!-- Funnel tag -->
+  <rect x="598" y="42" width="140" height="28" rx="14" fill="#ffffff" opacity="0.15"/>
+  <text x="668" y="61" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">Funnel Analysis</text>
+
+  <!-- Cohort tag -->
+  <rect x="748" y="42" width="120" height="28" rx="14" fill="#ffffff" opacity="0.15"/>
+  <text x="808" y="61" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">Cohort Retention</text>
+
+  <!-- RFM tag -->
+  <rect x="598" y="80" width="140" height="28" rx="14" fill="#ffffff" opacity="0.15"/>
+  <text x="668" y="99" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">RFM Segmentation</text>
+
+  <!-- Power BI tag -->
+  <rect x="748" y="80" width="120" height="28" rx="14" fill="#ffffff" opacity="0.15"/>
+  <text x="808" y="99" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">Power BI Dashboard</text>
+
+  <!-- Bottom border line -->
+  <rect x="0" y="172" width="900" height="8" fill="#c0151b" rx="0"/>
+  <rect x="0" y="168" width="900" height="4" fill="#ffffff" opacity="0.1"/>
+
+</svg>

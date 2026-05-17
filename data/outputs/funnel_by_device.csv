@@ -1,0 +1,4 @@
+device,total_sessions,purchase_sessions,overall_cvr_pct,atc_cvr_pct,checkout_cvr_pct,cart_abandonment_pct,checkout_abandonment_pct
+desktop,35112,9811,27.94,68.05,37.37,58.94,25.23
+tablet,6516,1815,27.85,67.39,37.26,58.67,25.25
+mobile,50741,14090,27.77,67.72,37.18,59.00,25.30

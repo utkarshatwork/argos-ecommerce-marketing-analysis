@@ -1,0 +1,7 @@
+source,total_sessions,purchase_sessions,overall_cvr_pct,atc_cvr_pct,checkout_cvr_pct,cart_abandonment_pct,checkout_abandonment_pct
+referral,7371,2111,28.64,68.61,37.31,58.26,23.24
+paid,11152,3171,28.43,68.08,37.50,58.23,24.18
+social,11047,3091,27.98,67.95,37.36,58.82,25.10
+direct,22970,6402,27.87,67.93,37.39,58.97,25.46
+email,8381,2318,27.66,67.55,37.38,59.05,26.01
+organic,31448,8623,27.42,67.51,36.99,59.38,25.87

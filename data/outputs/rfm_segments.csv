@@ -1,0 +1,7 @@
+segment,customer_count,pct_of_customers,total_revenue_gbp,pct_of_revenue,avg_revenue_per_customer_gbp,avg_orders,avg_recency_days,avg_r_score,avg_f_score,avg_m_score
+"Loyal Customers",3703,25.53,1027259.24,37.89,277.41,2.40,420,3.6,4.0,4.0
+Lost,5242,36.14,574130.37,21.18,109.53,1.29,952,2.1,2.3,2.2
+Champions,1351,9.31,518854.66,19.14,384.05,2.95,97,5.0,4.6,4.6
+"Cannot Lose Them",738,5.09,270189.49,9.97,366.11,2.56,1072,1.6,4.6,4.5
+"At Risk",1956,13.49,223733.85,8.25,114.38,1.37,819,2.3,2.6,2.6
+"Potential Loyalists",1515,10.44,96992.83,3.58,64.02,1.00,224,4.5,1.0,1.8

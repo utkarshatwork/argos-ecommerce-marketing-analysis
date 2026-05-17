@@ -1,0 +1,1198 @@
+product_id,category,name,price_gbp,cost_gbp,margin_gbp
+1,Electronics,SSD MediumBlue 149,450.52,278.63,171.89
+2,Electronics,Keyboard DeepPink 696,393.52,207.87,185.65
+3,Electronics,Headphones Orchid 188,433.34,244.58,188.76
+4,Electronics,Smartwatch BurlyWood 664,212.0,121.31,90.69
+5,Electronics,Smartwatch Cornsilk 328,50.32,33.69,16.63
+6,Electronics,Headphones WhiteSmoke 326,283.57,175.53,108.04
+7,Electronics,Headphones DarkGray 529,274.37,148.15,126.22
+8,Electronics,Mouse Moccasin 673,267.17,179.35,87.82
+9,Electronics,Mouse Chartreuse 292,70.1,47.07,23.03
+10,Electronics,SSD Tan 677,67.58,48.22,19.36
+11,Electronics,Headphones HotPink 644,302.44,196.26,106.18
+12,Electronics,Smartwatch Blue 564,373.69,239.04,134.65
+13,Electronics,SSD DarkCyan 815,158.69,117.16,41.53
+14,Electronics,Webcam PowderBlue 606,60.56,35.74,24.82
+15,Electronics,SSD PeachPuff 174,352.17,206.51,145.66
+16,Electronics,Keyboard CornflowerBlue 450,254.22,139.7,114.52
+17,Electronics,Mouse LawnGreen 784,443.95,278.14,165.81
+18,Electronics,Keyboard DarkGoldenRod 996,367.99,247.25,120.74
+19,Electronics,SSD Peru 608,176.86,107.01,69.85
+20,Electronics,Speaker Chocolate 376,54.66,28.87,25.79
+21,Electronics,Speaker DarkRed 848,337.57,175.37,162.2
+22,Electronics,Monitor Ivory 941,315.1,251.43,63.67
+23,Electronics,Speaker Chocolate 784,151.85,93.5,58.35
+24,Electronics,SSD Orchid 272,33.86,21.62,12.24
+25,Electronics,Keyboard BurlyWood 394,246.01,139.11,106.9
+26,Electronics,Mouse Indigo 992,356.19,220.62,135.57
+27,Electronics,Speaker Brown 662,59.98,38.08,21.9
+28,Electronics,Monitor DarkSlateBlue 984,421.49,314.34,107.15
+29,Electronics,Monitor LightSteelBlue 799,341.79,272.04,69.75
+30,Electronics,Smartwatch PeachPuff 280,454.97,248.08,206.89
+31,Electronics,Mouse DarkTurquoise 596,128.15,73.05,55.1
+32,Electronics,Mouse Yellow 529,142.02,71.19,70.83
+33,Electronics,SSD DarkOrchid 228,298.3,177.66,120.64
+34,Electronics,Headphones Linen 995,229.33,174.59,54.74
+35,Electronics,Smartwatch Gainsboro 593,202.95,125.47,77.48
+36,Electronics,Smartwatch DarkKhaki 313,51.73,26.91,24.82
+37,Electronics,Speaker Gold 153,96.78,58.26,38.52
+38,Electronics,Keyboard Navy 203,23.8,12.98,10.82
+39,Electronics,SSD DarkGray 312,300.07,156.36,143.71
+40,Electronics,Smartwatch Coral 455,90.59,52.15,38.44
+41,Electronics,SSD Chocolate 599,237.21,126.82,110.39
+42,Electronics,Speaker GreenYellow 247,240.03,142.47,97.56
+43,Electronics,Keyboard SpringGreen 590,361.27,260.88,100.39
+44,Electronics,Mouse White 640,256.2,143.87,112.33
+45,Electronics,SSD Pink 127,89.71,59.47,30.24
+46,Electronics,Monitor Maroon 812,464.32,352.42,111.9
+47,Electronics,Monitor SeaGreen 464,257.14,198.63,58.51
+48,Electronics,Webcam SaddleBrown 437,263.53,193.35,70.18
+49,Electronics,Webcam MistyRose 876,299.84,220.84,79.0
+50,Electronics,Webcam Lime 857,386.67,288.26,98.41
+51,Electronics,Webcam LightBlue 848,113.72,73.68,40.04
+52,Electronics,Headphones Gainsboro 583,469.32,345.9,123.42
+53,Electronics,Monitor LemonChiffon 452,110.9,75.58,35.32
+54,Electronics,Speaker Cyan 457,387.8,278.02,109.78
+55,Electronics,SSD Lime 581,59.97,31.82,28.15
+56,Electronics,Webcam Violet 724,175.78,113.34,62.44
+57,Electronics,Headphones Snow 918,239.61,166.74,72.87
+58,Electronics,Keyboard MediumSpringGreen 497,399.54,214.15,185.39
+59,Electronics,Webcam RosyBrown 908,238.96,132.28,106.68
+60,Electronics,SSD LightSlateGray 839,62.77,49.2,13.57
+61,Electronics,Smartwatch Cornsilk 186,232.26,167.92,64.34
+62,Electronics,Mouse DarkOrchid 254,100.25,53.95,46.3
+63,Electronics,Speaker Thistle 946,386.87,210.4,176.47
+64,Electronics,Speaker PeachPuff 661,319.67,193.44,126.23
+65,Electronics,Mouse FireBrick 843,33.34,24.66,8.68
+66,Electronics,Keyboard MediumSpringGreen 544,260.82,203.46,57.36
+67,Electronics,Webcam DeepPink 357,395.72,222.91,172.81
+68,Electronics,Webcam SlateGray 700,155.62,89.04,66.58
+69,Electronics,SSD PeachPuff 234,140.49,87.91,52.58
+70,Electronics,Headphones BlueViolet 569,433.48,262.75,170.73
+71,Electronics,Smartwatch Crimson 233,396.16,302.45,93.71
+72,Electronics,Mouse Maroon 550,259.44,131.17,128.27
+73,Electronics,Mouse MediumSpringGreen 253,297.74,218.18,79.56
+74,Electronics,Mouse MediumVioletRed 223,87.45,59.96,27.49
+75,Electronics,Headphones SpringGreen 668,170.49,111.75,58.74
+76,Electronics,Speaker SaddleBrown 673,376.86,200.43,176.43
+77,Electronics,Headphones CornflowerBlue 890,135.6,79.06,56.54
+78,Electronics,Keyboard DarkGoldenRod 878,252.33,168.68,83.65
+79,Electronics,Keyboard LightPink 617,223.29,152.68,70.61
+80,Electronics,Webcam Sienna 646,335.64,213.37,122.27
+81,Electronics,Speaker Coral 635,252.34,144.92,107.42
+82,Electronics,Monitor Chocolate 307,439.23,337.25,101.98
+83,Electronics,Speaker Magenta 552,85.45,45.84,39.61
+84,Electronics,SSD RosyBrown 174,56.37,32.26,24.11
+85,Electronics,Webcam LightSkyBlue 895,325.16,239.05,86.11
+86,Electronics,Mouse OliveDrab 474,446.76,309.62,137.14
+87,Electronics,Mouse MediumTurquoise 578,137.67,74.5,63.17
+88,Electronics,Webcam Beige 598,359.93,190.13,169.8
+89,Electronics,Mouse SandyBrown 265,469.44,351.95,117.49
+90,Electronics,Smartwatch MidnightBlue 531,471.33,292.77,178.56
+91,Electronics,Webcam FloralWhite 474,184.28,97.24,87.04
+92,Electronics,Headphones DarkOrange 820,175.89,112.15,63.74
+93,Electronics,Headphones Snow 402,196.77,128.93,67.84
+94,Electronics,Keyboard Chocolate 334,74.51,57.79,16.72
+95,Electronics,Keyboard IndianRed 897,61.55,35.79,25.76
+96,Electronics,Mouse LightSlateGray 532,145.48,78.39,67.09
+97,Electronics,Monitor DarkSeaGreen 627,206.5,136.49,70.01
+98,Electronics,Speaker LightBlue 158,339.1,178.65,160.45
+99,Electronics,Mouse Orchid 117,215.22,112.28,102.94
+100,Electronics,Keyboard OrangeRed 976,384.67,202.0,182.67
+101,Electronics,Webcam SpringGreen 564,53.7,40.75,12.95
+102,Electronics,Headphones Cyan 374,176.42,117.48,58.94
+103,Electronics,Mouse FireBrick 212,43.16,30.76,12.4
+104,Electronics,Mouse RosyBrown 419,141.63,78.51,63.12
+105,Electronics,Monitor PaleGoldenRod 556,262.85,147.66,115.19
+106,Electronics,Mouse LightSeaGreen 356,145.52,107.84,37.68
+107,Electronics,Headphones DarkSlateGray 664,30.61,22.04,8.57
+108,Electronics,Webcam Plum 557,255.26,146.44,108.82
+109,Electronics,Keyboard LightSeaGreen 772,320.14,222.5,97.64
+110,Electronics,Speaker PapayaWhip 618,269.52,206.62,62.9
+111,Electronics,Monitor MintCream 450,333.39,264.95,68.44
+112,Electronics,Webcam Olive 751,398.48,283.72,114.76
+113,Electronics,Mouse Lavender 155,205.94,124.44,81.5
+114,Electronics,Mouse DeepPink 361,30.12,20.71,9.41
+115,Electronics,Smartwatch DarkBlue 961,97.21,51.07,46.14
+116,Electronics,Smartwatch Fuchsia 388,415.71,291.48,124.23
+117,Electronics,Webcam DeepPink 289,335.62,172.36,163.26
+118,Electronics,Mouse Lavender 472,144.85,72.58,72.27
+119,Electronics,SSD Lavender 350,461.68,306.61,155.07
+120,Electronics,Headphones Aquamarine 465,458.54,271.85,186.69
+121,Electronics,Mouse SlateBlue 586,24.18,14.86,9.32
+122,Electronics,Monitor Gainsboro 616,250.1,140.13,109.97
+123,Electronics,Headphones LightGray 247,64.61,48.14,16.47
+124,Electronics,Smartwatch LightSkyBlue 406,287.94,178.0,109.94
+125,Electronics,Monitor AntiqueWhite 641,307.24,161.4,145.84
+126,Electronics,Mouse DarkViolet 710,319.79,228.59,91.2
+127,Electronics,Smartwatch PeachPuff 606,367.87,263.47,104.4
+128,Electronics,Mouse White 248,151.66,103.98,47.68
+129,Electronics,Headphones NavajoWhite 625,395.13,282.32,112.81
+130,Electronics,Smartwatch MediumAquaMarine 242,354.16,263.38,90.78
+131,Electronics,Headphones DarkSalmon 828,395.83,267.27,128.56
+132,Electronics,Webcam Thistle 752,62.02,31.79,30.23
+133,Electronics,SSD CadetBlue 562,455.77,279.38,176.39
+134,Electronics,Headphones SaddleBrown 797,306.39,210.76,95.63
+135,Electronics,Webcam OrangeRed 916,244.03,122.26,121.77
+136,Electronics,Keyboard Orchid 648,360.64,234.74,125.9
+137,Electronics,Keyboard PaleGoldenRod 854,320.58,166.64,153.94
+138,Electronics,Speaker OrangeRed 371,137.26,71.7,65.56
+139,Electronics,Webcam DarkKhaki 857,352.12,197.74,154.38
+140,Electronics,Speaker SkyBlue 590,246.12,151.31,94.81
+141,Electronics,Monitor PaleGoldenRod 758,369.06,252.84,116.22
+142,Electronics,Webcam Chocolate 360,58.59,31.88,26.71
+143,Electronics,Monitor Gold 593,303.41,163.85,139.56
+144,Electronics,Headphones CornflowerBlue 201,242.45,191.96,50.49
+145,Electronics,Webcam HoneyDew 628,327.97,192.6,135.37
+146,Electronics,Monitor Purple 221,232.94,149.06,83.88
+147,Electronics,Webcam DodgerBlue 584,164.04,86.24,77.8
+148,Electronics,Headphones DarkOliveGreen 618,154.11,80.59,73.52
+149,Electronics,Speaker MediumSpringGreen 315,471.28,290.33,180.95
+150,Electronics,Keyboard CadetBlue 636,285.54,154.91,130.63
+151,Electronics,Monitor DarkKhaki 939,452.72,244.37,208.35
+152,Electronics,Monitor AliceBlue 336,423.05,300.79,122.26
+153,Electronics,Speaker DeepPink 125,427.94,276.38,151.56
+154,Electronics,Mouse WhiteSmoke 561,25.32,16.39,8.93
+155,Electronics,Smartwatch DarkGreen 452,159.67,86.58,73.09
+156,Electronics,Smartwatch Moccasin 101,166.03,124.86,41.17
+157,Electronics,SSD Bisque 222,361.76,271.94,89.82
+158,Electronics,Webcam Cornsilk 396,344.77,265.64,79.13
+159,Electronics,Monitor HoneyDew 990,191.31,118.21,73.1
+160,Electronics,Keyboard OldLace 381,186.12,116.96,69.16
+161,Electronics,Headphones DeepPink 777,150.07,77.36,72.71
+162,Electronics,Monitor LightCoral 372,309.62,168.64,140.98
+163,Electronics,Smartwatch MediumTurquoise 482,253.79,141.35,112.44
+164,Electronics,Smartwatch Moccasin 746,421.88,313.71,108.17
+165,Electronics,Smartwatch Sienna 662,435.01,340.27,94.74
+166,Electronics,Webcam DarkRed 849,347.73,179.02,168.71
+167,Electronics,Smartwatch DarkOrange 759,226.72,164.56,62.16
+168,Electronics,Monitor SlateBlue 663,242.36,187.48,54.88
+169,Electronics,Mouse SeaGreen 388,100.59,62.81,37.78
+170,Electronics,Monitor Silver 768,138.86,100.2,38.66
+171,Electronics,Monitor SkyBlue 594,206.62,118.11,88.51
+172,Home & Kitchen,Lamp Magenta 758,134.72,72.2,62.52
+173,Home & Kitchen,Coffee Maker DarkBlue 931,22.15,14.4,7.75
+174,Home & Kitchen,Vacuum DarkTurquoise 440,112.25,71.38,40.87
+175,Home & Kitchen,Toaster DarkKhaki 297,93.21,50.51,42.7
+176,Home & Kitchen,Coffee Maker MediumSpringGreen 193,25.1,15.12,9.98
+177,Home & Kitchen,Air Fryer LightGray 683,53.24,30.75,22.49
+178,Home & Kitchen,Coffee Maker Silver 522,176.12,127.67,48.45
+179,Home & Kitchen,Vacuum DodgerBlue 485,86.37,56.77,29.6
+180,Home & Kitchen,Air Fryer Tomato 384,72.02,37.35,34.67
+181,Home & Kitchen,Lamp Beige 615,191.37,102.91,88.46
+182,Home & Kitchen,Lamp GreenYellow 321,127.28,96.59,30.69
+183,Home & Kitchen,Blender Wheat 509,59.29,34.06,25.23
+184,Home & Kitchen,Cookware MistyRose 969,92.44,72.67,19.77
+185,Home & Kitchen,Toaster DarkViolet 133,173.4,87.83,85.57
+186,Home & Kitchen,Vacuum YellowGreen 584,142.42,109.48,32.94
+187,Home & Kitchen,Lamp Bisque 945,100.77,52.6,48.17
+188,Home & Kitchen,Lamp Wheat 354,170.09,134.66,35.43
+189,Home & Kitchen,Toaster Lime 634,28.57,15.61,12.96
+190,Home & Kitchen,Cookware DarkGoldenRod 817,28.54,21.34,7.2
+191,Home & Kitchen,Cookware LightGoldenRodYellow 187,168.4,129.41,38.99
+192,Home & Kitchen,Lamp Tomato 228,155.2,77.66,77.54
+193,Home & Kitchen,Coffee Maker Moccasin 832,115.85,59.23,56.62
+194,Home & Kitchen,Air Fryer FireBrick 640,190.37,130.97,59.4
+195,Home & Kitchen,Cookware MintCream 201,90.83,66.23,24.6
+196,Home & Kitchen,Blender Ivory 296,64.84,50.77,14.07
+197,Home & Kitchen,Vacuum White 101,57.36,42.28,15.08
+198,Home & Kitchen,Blender Yellow 385,109.8,87.72,22.08
+199,Home & Kitchen,Air Fryer SteelBlue 586,130.11,99.56,30.55
+200,Home & Kitchen,Lamp MediumPurple 521,52.41,30.09,22.32
+201,Home & Kitchen,Cookware Ivory 298,131.08,67.71,63.37
+202,Home & Kitchen,Vacuum GoldenRod 183,175.66,121.94,53.72
+203,Home & Kitchen,Air Fryer LawnGreen 479,51.1,32.05,19.05
+204,Home & Kitchen,Coffee Maker PaleGoldenRod 835,101.36,71.84,29.52
+205,Home & Kitchen,Vacuum Khaki 106,76.6,47.41,29.19
+206,Home & Kitchen,Toaster Green 169,63.29,47.69,15.6
+207,Home & Kitchen,Coffee Maker Tomato 884,101.89,57.07,44.82
+208,Home & Kitchen,Toaster Snow 371,44.67,28.57,16.1
+209,Home & Kitchen,Toaster MintCream 738,176.52,94.03,82.49
+210,Home & Kitchen,Vacuum Black 596,123.57,95.02,28.55
+211,Home & Kitchen,Vacuum Black 709,180.52,93.31,87.21
+212,Home & Kitchen,Coffee Maker LightSeaGreen 124,182.7,94.33,88.37
+213,Home & Kitchen,Lamp SeaShell 161,34.81,17.95,16.86
+214,Home & Kitchen,Coffee Maker LightGoldenRodYellow 421,82.48,63.46,19.02
+215,Home & Kitchen,Cookware GoldenRod 269,29.36,15.38,13.98
+216,Home & Kitchen,Air Fryer MediumTurquoise 637,44.05,30.64,13.41
+217,Home & Kitchen,Cookware RosyBrown 842,96.56,57.31,39.25
+218,Home & Kitchen,Vacuum MediumVioletRed 553,167.0,132.85,34.15
+219,Home & Kitchen,Coffee Maker Moccasin 182,28.56,14.95,13.61
+220,Home & Kitchen,Air Fryer Cyan 674,87.56,67.03,20.53
+221,Home & Kitchen,Toaster Indigo 941,47.23,28.67,18.56
+222,Home & Kitchen,Air Fryer DarkKhaki 150,163.75,103.12,60.63
+223,Home & Kitchen,Cookware Khaki 557,97.67,59.76,37.91
+224,Home & Kitchen,Coffee Maker SeaShell 585,69.2,49.9,19.3
+225,Home & Kitchen,Blender Gray 740,127.66,73.33,54.33
+226,Home & Kitchen,Toaster MediumSlateBlue 575,84.65,51.86,32.79
+227,Home & Kitchen,Blender GreenYellow 299,160.21,83.08,77.13
+228,Home & Kitchen,Cookware SkyBlue 471,19.81,13.51,6.3
+229,Home & Kitchen,Air Fryer AliceBlue 144,71.41,56.14,15.27
+230,Home & Kitchen,Air Fryer Silver 382,149.43,105.63,43.8
+231,Home & Kitchen,Air Fryer MediumTurquoise 924,8.62,6.26,2.36
+232,Home & Kitchen,Cookware DarkBlue 945,187.36,97.35,90.01
+233,Home & Kitchen,Coffee Maker DarkOrchid 576,28.23,20.18,8.05
+234,Home & Kitchen,Toaster Orange 540,81.18,46.7,34.48
+235,Home & Kitchen,Toaster Green 287,101.46,78.98,22.48
+236,Home & Kitchen,Blender Silver 942,160.07,115.5,44.57
+237,Home & Kitchen,Cookware Fuchsia 435,154.42,105.34,49.08
+238,Home & Kitchen,Toaster PowderBlue 901,68.49,41.68,26.81
+239,Home & Kitchen,Lamp MediumSeaGreen 870,22.88,12.79,10.09
+240,Home & Kitchen,Coffee Maker DarkCyan 134,54.79,28.46,26.33
+241,Home & Kitchen,Vacuum Orchid 536,112.67,67.35,45.32
+242,Home & Kitchen,Blender SandyBrown 186,195.19,113.1,82.09
+243,Home & Kitchen,Coffee Maker PaleGoldenRod 826,26.18,17.01,9.17
+244,Home & Kitchen,Vacuum DarkBlue 571,40.74,21.99,18.75
+245,Home & Kitchen,Lamp DimGray 651,176.88,100.91,75.97
+246,Home & Kitchen,Toaster FloralWhite 898,154.63,112.55,42.08
+247,Home & Kitchen,Toaster DarkSalmon 374,63.63,37.15,26.48
+248,Home & Kitchen,Air Fryer Black 549,56.07,32.41,23.66
+249,Home & Kitchen,Coffee Maker DeepPink 388,43.12,24.61,18.51
+250,Home & Kitchen,Lamp SeaGreen 357,43.59,22.64,20.95
+251,Home & Kitchen,Coffee Maker DarkViolet 927,104.09,59.27,44.82
+252,Home & Kitchen,Blender Sienna 204,131.77,105.06,26.71
+253,Home & Kitchen,Blender MediumVioletRed 960,97.91,73.02,24.89
+254,Home & Kitchen,Vacuum DeepSkyBlue 400,181.27,92.83,88.44
+255,Home & Kitchen,Coffee Maker DarkSeaGreen 947,30.5,16.98,13.52
+256,Home & Kitchen,Lamp Beige 624,44.71,23.37,21.34
+257,Home & Kitchen,Toaster Aquamarine 893,41.6,28.33,13.27
+258,Home & Kitchen,Toaster DarkKhaki 752,133.94,67.22,66.72
+259,Home & Kitchen,Lamp Violet 138,142.46,86.17,56.29
+260,Home & Kitchen,Air Fryer DarkSlateGray 361,72.36,37.14,35.22
+261,Home & Kitchen,Blender PowderBlue 308,121.55,84.54,37.01
+262,Home & Kitchen,Toaster GoldenRod 794,10.06,6.01,4.05
+263,Home & Kitchen,Air Fryer HotPink 308,43.0,25.52,17.48
+264,Home & Kitchen,Blender Black 164,158.69,105.43,53.26
+265,Home & Kitchen,Vacuum LightCoral 663,27.12,16.78,10.34
+266,Home & Kitchen,Coffee Maker HotPink 267,129.09,68.07,61.02
+267,Home & Kitchen,Vacuum LightSteelBlue 390,139.75,87.06,52.69
+268,Home & Kitchen,Cookware SteelBlue 419,66.22,52.05,14.17
+269,Home & Kitchen,Cookware LawnGreen 526,115.31,70.01,45.3
+270,Home & Kitchen,Blender MediumOrchid 472,171.76,137.24,34.52
+271,Home & Kitchen,Cookware LightGoldenRodYellow 308,45.29,32.54,12.75
+272,Home & Kitchen,Blender YellowGreen 216,90.22,49.34,40.88
+273,Home & Kitchen,Toaster PeachPuff 473,25.06,16.87,8.19
+274,Home & Kitchen,Vacuum DarkSeaGreen 152,154.47,83.26,71.21
+275,Home & Kitchen,Lamp Chocolate 506,34.92,25.9,9.02
+276,Home & Kitchen,Blender MidnightBlue 854,116.52,90.67,25.85
+277,Home & Kitchen,Lamp Salmon 265,40.45,24.44,16.01
+278,Home & Kitchen,Lamp Tomato 492,40.47,21.05,19.42
+279,Home & Kitchen,Vacuum PeachPuff 924,150.77,111.22,39.55
+280,Home & Kitchen,Coffee Maker SteelBlue 144,65.09,48.89,16.2
+281,Home & Kitchen,Vacuum DarkSeaGreen 751,67.54,46.08,21.46
+282,Home & Kitchen,Vacuum White 804,24.26,17.32,6.94
+283,Home & Kitchen,Toaster DeepPink 977,176.86,122.4,54.46
+284,Home & Kitchen,Coffee Maker Violet 300,125.65,86.0,39.65
+285,Home & Kitchen,Toaster Teal 142,97.57,65.34,32.23
+286,Home & Kitchen,Vacuum Azure 467,185.85,101.65,84.2
+287,Home & Kitchen,Blender Purple 935,36.24,28.67,7.57
+288,Home & Kitchen,Coffee Maker Gainsboro 875,15.69,10.49,5.2
+289,Home & Kitchen,Cookware AntiqueWhite 220,15.13,11.37,3.76
+290,Home & Kitchen,Vacuum DeepPink 742,121.57,80.84,40.73
+291,Home & Kitchen,Toaster ForestGreen 696,65.96,41.29,24.67
+292,Home & Kitchen,Coffee Maker DarkTurquoise 557,88.62,61.83,26.79
+293,Home & Kitchen,Lamp Sienna 733,91.01,46.14,44.87
+294,Home & Kitchen,Vacuum DarkOrchid 733,96.12,60.94,35.18
+295,Home & Kitchen,Toaster Chocolate 929,163.17,122.54,40.63
+296,Home & Kitchen,Vacuum MediumOrchid 467,83.8,43.59,40.21
+297,Home & Kitchen,Vacuum Tomato 616,77.17,57.16,20.01
+298,Home & Kitchen,Lamp Wheat 233,132.48,67.86,64.62
+299,Home & Kitchen,Blender SkyBlue 837,182.73,108.57,74.16
+300,Home & Kitchen,Lamp DarkMagenta 486,23.06,16.73,6.33
+301,Home & Kitchen,Cookware Chartreuse 977,188.19,101.78,86.41
+302,Home & Kitchen,Blender LightBlue 934,196.77,141.6,55.17
+303,Home & Kitchen,Blender Gold 603,44.63,35.46,9.17
+304,Home & Kitchen,Air Fryer LightSalmon 269,189.28,146.66,42.62
+305,Home & Kitchen,Cookware BlueViolet 167,157.38,122.62,34.76
+306,Home & Kitchen,Toaster DarkGreen 262,74.43,54.1,20.33
+307,Home & Kitchen,Air Fryer Tan 935,177.88,103.62,74.26
+308,Home & Kitchen,Vacuum RoyalBlue 591,35.12,22.85,12.27
+309,Home & Kitchen,Coffee Maker Black 343,120.12,82.25,37.87
+310,Home & Kitchen,Air Fryer Coral 513,78.48,43.92,34.56
+311,Home & Kitchen,Coffee Maker Red 435,128.6,75.03,53.57
+312,Home & Kitchen,Vacuum MediumOrchid 217,39.9,29.34,10.56
+313,Home & Kitchen,Toaster Tan 468,108.52,74.98,33.54
+314,Home & Kitchen,Toaster Thistle 805,93.8,61.57,32.23
+315,Home & Kitchen,Blender Green 977,55.69,36.79,18.9
+316,Home & Kitchen,Vacuum LightSalmon 484,147.81,90.38,57.43
+317,Home & Kitchen,Air Fryer RoyalBlue 882,117.37,71.37,46.0
+318,Home & Kitchen,Blender Teal 861,91.76,50.74,41.02
+319,Home & Kitchen,Blender White 417,64.09,41.97,22.12
+320,Home & Kitchen,Cookware Silver 779,191.05,145.4,45.65
+321,Home & Kitchen,Air Fryer Tan 326,146.88,106.37,40.51
+322,Home & Kitchen,Coffee Maker LightBlue 527,63.07,43.37,19.7
+323,Home & Kitchen,Lamp Turquoise 600,76.93,39.57,37.36
+324,Home & Kitchen,Coffee Maker LightGoldenRodYellow 155,124.03,63.71,60.32
+325,Home & Kitchen,Blender Green 635,115.43,68.23,47.2
+326,Home & Kitchen,Air Fryer RosyBrown 408,109.17,68.12,41.05
+327,Home & Kitchen,Lamp DarkSlateGray 948,33.25,20.28,12.97
+328,Home & Kitchen,Vacuum PapayaWhip 920,37.98,19.15,18.83
+329,Home & Kitchen,Coffee Maker DarkRed 165,142.03,90.23,51.8
+330,Home & Kitchen,Cookware OrangeRed 376,35.34,24.72,10.62
+331,Home & Kitchen,Vacuum Red 157,161.78,127.82,33.96
+332,Home & Kitchen,Cookware Maroon 708,163.54,125.56,37.98
+333,Home & Kitchen,Cookware Cornsilk 630,117.58,80.02,37.56
+334,Home & Kitchen,Cookware LawnGreen 100,101.34,55.69,45.65
+335,Home & Kitchen,Blender Pink 290,19.57,9.93,9.64
+336,Home & Kitchen,Coffee Maker Cornsilk 207,38.09,29.46,8.63
+337,Home & Kitchen,Blender HotPink 301,124.05,86.47,37.58
+338,Home & Kitchen,Coffee Maker LimeGreen 758,86.24,56.52,29.72
+339,Home & Kitchen,Lamp DarkRed 727,130.68,81.62,49.06
+340,Home & Kitchen,Coffee Maker DeepSkyBlue 740,104.33,54.16,50.17
+341,Home & Kitchen,Blender Moccasin 589,196.37,140.86,55.51
+342,Home & Kitchen,Cookware DarkTurquoise 547,109.98,67.37,42.61
+343,Beauty,Lipstick LightCoral 771,86.83,45.51,41.32
+344,Beauty,Conditioner DarkSlateGray 367,19.88,15.89,3.99
+345,Beauty,Serum SeaGreen 867,62.46,33.54,28.92
+346,Beauty,Lipstick Indigo 153,89.61,51.88,37.73
+347,Beauty,Shampoo DarkGray 802,61.71,43.43,18.28
+348,Beauty,Sunscreen Orchid 322,92.25,54.3,37.95
+349,Beauty,Moisturizer SlateBlue 366,83.91,42.34,41.57
+350,Beauty,Serum DodgerBlue 263,80.42,45.1,35.32
+351,Beauty,Lipstick Ivory 498,87.07,48.55,38.52
+352,Beauty,Shampoo DodgerBlue 972,58.57,35.95,22.62
+353,Beauty,Lipstick Plum 961,87.68,69.66,18.02
+354,Beauty,Sunscreen Thistle 814,46.6,35.04,11.56
+355,Beauty,Moisturizer PaleGreen 842,81.86,51.67,30.19
+356,Beauty,Serum MediumSlateBlue 317,55.77,33.03,22.74
+357,Beauty,Conditioner PeachPuff 275,60.51,31.67,28.84
+358,Beauty,Serum Gray 736,6.94,3.71,3.23
+359,Beauty,Serum MintCream 129,35.28,19.14,16.14
+360,Beauty,Moisturizer MediumAquaMarine 749,7.73,5.47,2.26
+361,Beauty,Moisturizer DarkGoldenRod 167,67.28,48.51,18.77
+362,Beauty,Sunscreen Moccasin 939,73.15,40.95,32.2
+363,Beauty,Sunscreen Azure 988,84.92,44.15,40.77
+364,Beauty,Lipstick MediumSlateBlue 310,89.74,47.76,41.98
+365,Beauty,Serum Salmon 968,14.13,7.2,6.93
+366,Beauty,Lipstick Purple 747,11.9,8.63,3.27
+367,Beauty,Shampoo Azure 910,47.3,25.53,21.77
+368,Beauty,Lipstick OliveDrab 533,22.57,13.45,9.12
+369,Beauty,Shampoo MediumPurple 389,5.85,3.38,2.47
+370,Beauty,Moisturizer Tomato 428,68.97,42.1,26.87
+371,Beauty,Sunscreen LightYellow 733,49.71,37.56,12.15
+372,Beauty,Lipstick Thistle 546,6.76,4.22,2.54
+373,Beauty,Sunscreen Coral 821,74.18,44.81,29.37
+374,Beauty,Moisturizer DarkOliveGreen 982,52.82,29.84,22.98
+375,Beauty,Moisturizer Khaki 546,56.15,32.91,23.24
+376,Beauty,Moisturizer DarkKhaki 868,51.52,30.22,21.3
+377,Beauty,Moisturizer DarkBlue 603,4.35,2.81,1.54
+378,Beauty,Lipstick LightGray 606,76.34,42.39,33.95
+379,Beauty,Sunscreen LightPink 366,35.49,26.61,8.88
+380,Beauty,Sunscreen BlueViolet 319,89.7,52.49,37.21
+381,Beauty,Lipstick Gainsboro 751,24.99,13.74,11.25
+382,Beauty,Moisturizer LightPink 674,48.49,38.66,9.83
+383,Beauty,Moisturizer DarkSeaGreen 510,61.0,37.0,24.0
+384,Beauty,Conditioner Peru 532,84.97,61.49,23.48
+385,Beauty,Lipstick LightGoldenRodYellow 369,6.24,3.51,2.73
+386,Beauty,Conditioner PaleGreen 488,85.83,55.81,30.02
+387,Beauty,Lipstick DeepPink 644,25.17,16.07,9.1
+388,Beauty,Sunscreen WhiteSmoke 761,72.49,52.62,19.87
+389,Beauty,Moisturizer Thistle 259,35.61,21.3,14.31
+390,Beauty,Conditioner Snow 273,64.1,46.32,17.78
+391,Beauty,Conditioner MediumOrchid 693,43.81,32.07,11.74
+392,Beauty,Serum DarkCyan 813,15.41,9.84,5.57
+393,Beauty,Serum LightSeaGreen 872,50.08,29.06,21.02
+394,Beauty,Lipstick Chartreuse 840,79.04,54.15,24.89
+395,Beauty,Serum Gainsboro 717,92.51,66.32,26.19
+396,Beauty,Sunscreen Peru 293,35.62,20.33,15.29
+397,Beauty,Shampoo Cornsilk 204,92.54,66.5,26.04
+398,Beauty,Serum LightGreen 493,91.38,48.47,42.91
+399,Beauty,Serum Azure 850,93.33,68.92,24.41
+400,Beauty,Shampoo DarkCyan 753,43.47,24.29,19.18
+401,Beauty,Moisturizer LightGoldenRodYellow 575,29.46,22.55,6.91
+402,Beauty,Moisturizer DarkBlue 547,5.1,3.86,1.24
+403,Beauty,Lipstick Indigo 403,24.16,19.19,4.97
+404,Beauty,Conditioner CornflowerBlue 855,5.96,3.44,2.52
+405,Beauty,Conditioner LightGray 973,4.45,2.54,1.91
+406,Beauty,Conditioner DarkRed 762,67.65,45.75,21.9
+407,Beauty,Conditioner SaddleBrown 768,80.81,56.6,24.21
+408,Beauty,Lipstick Aqua 795,67.55,51.05,16.5
+409,Beauty,Serum MediumSlateBlue 420,62.24,39.59,22.65
+410,Beauty,Shampoo PapayaWhip 529,61.03,32.3,28.73
+411,Beauty,Serum LightGreen 744,75.03,53.56,21.47
+412,Beauty,Serum DarkSeaGreen 566,26.67,16.72,9.95
+413,Beauty,Moisturizer Brown 791,60.42,37.63,22.79
+414,Beauty,Lipstick Violet 770,88.46,49.08,39.38
+415,Beauty,Shampoo LawnGreen 601,74.65,46.03,28.62
+416,Beauty,Moisturizer DarkOliveGreen 264,7.42,4.92,2.5
+417,Beauty,Lipstick DodgerBlue 631,74.98,58.65,16.33
+418,Beauty,Shampoo LightGray 654,13.14,8.83,4.31
+419,Beauty,Serum BurlyWood 754,69.12,45.18,23.94
+420,Beauty,Shampoo Gainsboro 567,51.34,32.0,19.34
+421,Beauty,Serum Green 626,93.92,52.14,41.78
+422,Beauty,Moisturizer Magenta 752,70.19,48.02,22.17
+423,Beauty,Moisturizer Linen 162,26.88,16.52,10.36
+424,Beauty,Moisturizer Wheat 743,10.78,8.35,2.43
+425,Beauty,Lipstick GreenYellow 211,65.26,43.99,21.27
+426,Beauty,Serum LightSteelBlue 639,31.52,19.54,11.98
+427,Beauty,Serum RosyBrown 573,94.28,74.32,19.96
+428,Beauty,Serum SteelBlue 170,18.9,14.72,4.18
+429,Beauty,Lipstick Fuchsia 838,21.5,14.89,6.61
+430,Beauty,Serum LightPink 782,77.96,42.4,35.56
+431,Beauty,Lipstick MediumTurquoise 523,79.42,58.66,20.76
+432,Beauty,Conditioner Azure 765,94.45,68.76,25.69
+433,Beauty,Serum LightCoral 902,74.8,47.93,26.87
+434,Beauty,Serum Blue 359,28.24,17.31,10.93
+435,Beauty,Conditioner Aquamarine 924,65.62,42.29,23.33
+436,Beauty,Lipstick Azure 770,76.53,46.48,30.05
+437,Beauty,Shampoo Tan 738,33.05,21.34,11.71
+438,Beauty,Lipstick Gold 256,11.71,9.01,2.7
+439,Beauty,Shampoo Thistle 947,81.58,42.19,39.39
+440,Beauty,Sunscreen Sienna 243,86.24,63.41,22.83
+441,Beauty,Sunscreen LemonChiffon 115,79.47,54.83,24.64
+442,Beauty,Lipstick RosyBrown 771,4.99,3.92,1.07
+443,Beauty,Shampoo DarkMagenta 246,26.66,14.14,12.52
+444,Beauty,Serum Plum 903,20.82,13.23,7.59
+445,Beauty,Serum Snow 647,22.89,14.21,8.68
+446,Beauty,Serum YellowGreen 900,59.32,41.9,17.42
+447,Beauty,Moisturizer OrangeRed 906,64.68,49.68,15.0
+448,Beauty,Lipstick Tan 809,80.15,44.82,35.33
+449,Beauty,Serum Linen 549,52.17,37.7,14.47
+450,Beauty,Lipstick IndianRed 370,84.14,56.08,28.06
+451,Beauty,Conditioner Khaki 604,25.22,13.67,11.55
+452,Beauty,Sunscreen MediumSpringGreen 247,9.26,5.93,3.33
+453,Beauty,Lipstick Gray 652,48.59,31.56,17.03
+454,Beauty,Sunscreen DarkSlateGray 960,82.34,41.33,41.01
+455,Beauty,Shampoo PaleGreen 781,46.47,31.08,15.39
+456,Beauty,Shampoo MediumTurquoise 528,80.32,49.19,31.13
+457,Beauty,Lipstick CadetBlue 751,10.8,7.47,3.33
+458,Beauty,Lipstick DarkSeaGreen 798,6.54,4.46,2.08
+459,Beauty,Lipstick Aquamarine 196,88.57,53.07,35.5
+460,Beauty,Sunscreen Cornsilk 247,47.94,34.85,13.09
+461,Beauty,Moisturizer LightCyan 229,23.34,14.58,8.76
+462,Beauty,Shampoo Plum 449,12.53,8.75,3.78
+463,Beauty,Conditioner DodgerBlue 315,74.68,49.75,24.93
+464,Beauty,Shampoo Chartreuse 667,43.49,27.26,16.23
+465,Beauty,Moisturizer DarkBlue 947,79.06,46.48,32.58
+466,Beauty,Conditioner Olive 378,40.63,26.46,14.17
+467,Beauty,Sunscreen Tan 604,35.27,19.79,15.48
+468,Beauty,Moisturizer LightSkyBlue 406,34.01,20.24,13.77
+469,Beauty,Serum LemonChiffon 903,57.23,39.52,17.71
+470,Beauty,Moisturizer LightYellow 515,40.19,26.77,13.42
+471,Beauty,Sunscreen Brown 211,56.11,34.76,21.35
+472,Beauty,Moisturizer Salmon 586,8.17,6.1,2.07
+473,Beauty,Sunscreen GhostWhite 612,73.54,38.09,35.45
+474,Beauty,Sunscreen DimGray 741,59.53,40.78,18.75
+475,Beauty,Lipstick LightGreen 797,67.22,45.64,21.58
+476,Beauty,Moisturizer RosyBrown 568,23.26,16.28,6.98
+477,Beauty,Lipstick AliceBlue 285,73.24,38.84,34.4
+478,Beauty,Moisturizer LightGray 771,42.25,22.4,19.85
+479,Beauty,Moisturizer Moccasin 905,37.46,27.97,9.49
+480,Beauty,Shampoo MediumPurple 409,55.02,31.77,23.25
+481,Beauty,Serum MediumBlue 541,42.27,25.18,17.09
+482,Beauty,Sunscreen LemonChiffon 155,62.25,48.57,13.68
+483,Beauty,Conditioner BlanchedAlmond 221,55.51,28.41,27.1
+484,Beauty,Conditioner Magenta 557,56.22,43.6,12.62
+485,Beauty,Moisturizer IndianRed 706,5.24,3.23,2.01
+486,Beauty,Lipstick MintCream 522,93.05,59.8,33.25
+487,Beauty,Sunscreen Gainsboro 317,13.22,9.16,4.06
+488,Beauty,Serum AliceBlue 109,60.9,38.25,22.65
+489,Beauty,Lipstick MediumSeaGreen 979,64.76,51.56,13.2
+490,Beauty,Moisturizer Olive 583,23.78,12.76,11.02
+491,Beauty,Moisturizer DarkBlue 561,28.98,19.43,9.55
+492,Beauty,Lipstick Sienna 474,71.56,55.59,15.97
+493,Beauty,Lipstick LightSeaGreen 847,68.78,52.04,16.74
+494,Beauty,Moisturizer SteelBlue 610,30.58,20.41,10.17
+495,Beauty,Conditioner Green 153,64.78,49.68,15.1
+496,Beauty,Lipstick LightBlue 766,6.86,3.56,3.3
+497,Beauty,Lipstick Tan 418,78.2,40.97,37.23
+498,Beauty,Shampoo AntiqueWhite 981,70.22,38.61,31.61
+499,Beauty,Conditioner DarkGoldenRod 688,59.27,35.26,24.01
+500,Beauty,Lipstick LightGray 248,43.81,30.79,13.02
+501,Beauty,Moisturizer DarkCyan 744,36.96,25.63,11.33
+502,Beauty,Conditioner DarkTurquoise 563,47.28,34.68,12.6
+503,Beauty,Shampoo PaleGoldenRod 399,75.23,50.41,24.82
+504,Beauty,Shampoo BlueViolet 820,9.46,7.49,1.97
+505,Beauty,Sunscreen OrangeRed 115,34.11,23.26,10.85
+506,Beauty,Serum Beige 538,58.56,34.7,23.86
+507,Beauty,Serum Lime 716,38.17,26.93,11.24
+508,Beauty,Serum LimeGreen 101,77.31,45.23,32.08
+509,Beauty,Shampoo Lavender 700,27.85,17.45,10.4
+510,Beauty,Moisturizer DarkBlue 988,30.16,16.35,13.81
+511,Beauty,Sunscreen Wheat 916,17.3,13.71,3.59
+512,Beauty,Sunscreen DeepSkyBlue 455,66.15,51.21,14.94
+513,Beauty,Sunscreen Orange 916,11.68,7.77,3.91
+514,Sports,Cycling Helmet MediumOrchid 339,52.56,38.11,14.45
+515,Sports,Tennis Racket Snow 576,146.32,102.91,43.41
+516,Sports,Dumbbell DeepPink 109,219.93,148.65,71.28
+517,Sports,Cycling Helmet LightSkyBlue 925,112.37,59.14,53.23
+518,Sports,Tennis Racket DarkViolet 693,184.44,105.11,79.33
+519,Sports,Water Bottle Brown 634,213.22,163.23,49.99
+520,Sports,Tennis Racket Thistle 293,116.26,78.68,37.58
+521,Sports,Dumbbell Pink 817,50.69,28.09,22.6
+522,Sports,Tennis Racket Tan 512,90.02,60.25,29.77
+523,Sports,Water Bottle DarkSlateGray 605,204.0,117.08,86.92
+524,Sports,Tennis Racket Violet 574,206.17,126.08,80.09
+525,Sports,Yoga Mat Tan 453,42.34,28.76,13.58
+526,Sports,Tennis Racket Azure 134,126.15,63.86,62.29
+527,Sports,Dumbbell Khaki 597,234.79,178.4,56.39
+528,Sports,Water Bottle DarkBlue 897,137.16,79.35,57.81
+529,Sports,Tennis Racket Black 885,104.58,81.99,22.59
+530,Sports,Water Bottle BlueViolet 360,195.21,154.03,41.18
+531,Sports,Yoga Mat DarkSlateBlue 487,84.48,67.45,17.03
+532,Sports,Yoga Mat MistyRose 478,12.67,6.47,6.2
+533,Sports,Cycling Helmet DarkKhaki 165,118.63,89.4,29.23
+534,Sports,Water Bottle OldLace 823,153.92,119.53,34.39
+535,Sports,Yoga Mat RoyalBlue 756,65.65,43.94,21.71
+536,Sports,Yoga Mat BurlyWood 502,226.94,159.07,67.87
+537,Sports,Dumbbell Azure 340,109.75,60.13,49.62
+538,Sports,Dumbbell White 460,46.03,36.02,10.01
+539,Sports,Yoga Mat LemonChiffon 957,214.56,165.5,49.06
+540,Sports,Yoga Mat SlateGray 857,65.81,43.04,22.77
+541,Sports,Cycling Helmet LightGray 873,19.18,10.42,8.76
+542,Sports,Yoga Mat AliceBlue 405,223.02,156.8,66.22
+543,Sports,Water Bottle SaddleBrown 207,142.76,103.84,38.92
+544,Sports,Cycling Helmet CornflowerBlue 227,81.04,46.77,34.27
+545,Sports,Tennis Racket SteelBlue 344,117.35,64.61,52.74
+546,Sports,Dumbbell WhiteSmoke 579,217.23,166.76,50.47
+547,Sports,Dumbbell DarkGoldenRod 952,190.6,104.27,86.33
+548,Sports,Dumbbell Violet 482,24.26,16.63,7.63
+549,Sports,Dumbbell Coral 494,185.86,146.35,39.51
+550,Sports,Yoga Mat Sienna 447,151.27,96.16,55.11
+551,Sports,Tennis Racket LightCoral 743,196.18,126.19,69.99
+552,Sports,Tennis Racket Crimson 158,39.26,22.24,17.02
+553,Sports,Dumbbell LightGray 248,170.96,113.86,57.1
+554,Sports,Cycling Helmet LavenderBlush 521,207.18,120.14,87.04
+555,Sports,Dumbbell GreenYellow 959,42.23,24.55,17.68
+556,Sports,Tennis Racket Lavender 602,83.49,45.95,37.54
+557,Sports,Yoga Mat Salmon 216,79.7,61.44,18.26
+558,Sports,Dumbbell Snow 906,232.07,119.99,112.08
+559,Sports,Dumbbell Olive 222,135.49,101.7,33.79
+560,Sports,Tennis Racket Crimson 542,180.45,142.78,37.67
+561,Sports,Tennis Racket Silver 199,236.56,183.93,52.63
+562,Sports,Cycling Helmet LightSlateGray 158,73.08,56.19,16.89
+563,Sports,Tennis Racket Brown 552,39.62,27.41,12.21
+564,Sports,Water Bottle Gray 101,84.96,46.05,38.91
+565,Sports,Water Bottle Crimson 141,72.39,44.01,28.38
+566,Sports,Cycling Helmet DarkViolet 241,56.67,38.05,18.62
+567,Sports,Dumbbell MediumPurple 279,126.65,72.08,54.57
+568,Sports,Dumbbell LightCyan 723,144.88,108.47,36.41
+569,Sports,Cycling Helmet LimeGreen 240,181.93,100.54,81.39
+570,Sports,Water Bottle DarkSlateBlue 296,160.85,110.75,50.1
+571,Sports,Water Bottle Aquamarine 808,77.38,38.92,38.46
+572,Sports,Water Bottle SkyBlue 156,100.46,71.98,28.48
+573,Sports,Water Bottle Chocolate 962,193.32,116.1,77.22
+574,Sports,Cycling Helmet SlateBlue 881,27.16,16.91,10.25
+575,Sports,Cycling Helmet LightGreen 354,37.07,25.94,11.13
+576,Sports,Dumbbell DarkGreen 137,136.22,108.39,27.83
+577,Sports,Dumbbell IndianRed 978,168.32,113.19,55.13
+578,Sports,Yoga Mat SlateGray 628,88.48,68.98,19.5
+579,Sports,Yoga Mat LightSteelBlue 936,34.18,24.42,9.76
+580,Sports,Tennis Racket Tomato 690,186.05,141.47,44.58
+581,Sports,Yoga Mat LightSlateGray 848,73.57,39.16,34.41
+582,Sports,Cycling Helmet SandyBrown 923,109.3,55.49,53.81
+583,Sports,Water Bottle SeaGreen 190,37.32,21.39,15.93
+584,Sports,Dumbbell SeaGreen 419,149.13,82.07,67.06
+585,Sports,Tennis Racket DarkOrchid 119,134.43,105.75,28.68
+586,Sports,Yoga Mat Green 367,220.0,158.76,61.24
+587,Sports,Yoga Mat Magenta 575,199.48,137.85,61.63
+588,Sports,Water Bottle DarkBlue 459,61.3,38.82,22.48
+589,Sports,Yoga Mat Sienna 226,171.74,88.2,83.54
+590,Sports,Cycling Helmet Azure 386,120.18,78.15,42.03
+591,Sports,Yoga Mat LightSteelBlue 240,34.47,21.42,13.05
+592,Sports,Water Bottle Salmon 250,142.84,108.32,34.52
+593,Sports,Water Bottle Crimson 945,112.91,69.89,43.02
+594,Sports,Yoga Mat Tan 530,222.6,137.26,85.34
+595,Sports,Water Bottle RoyalBlue 505,200.03,131.56,68.47
+596,Sports,Yoga Mat LightGreen 346,185.54,111.61,73.93
+597,Sports,Tennis Racket Orange 677,171.37,129.03,42.34
+598,Sports,Tennis Racket HoneyDew 154,194.33,146.58,47.75
+599,Sports,Tennis Racket HoneyDew 461,125.67,98.95,26.72
+600,Sports,Dumbbell Crimson 111,207.13,144.77,62.36
+601,Sports,Tennis Racket DarkGoldenRod 432,31.47,17.51,13.96
+602,Sports,Cycling Helmet DarkTurquoise 330,52.64,36.89,15.75
+603,Sports,Dumbbell Violet 564,103.37,64.0,39.37
+604,Sports,Yoga Mat LightGray 141,193.0,147.71,45.29
+605,Sports,Yoga Mat MistyRose 794,206.0,141.37,64.63
+606,Sports,Water Bottle DarkSeaGreen 136,69.39,45.99,23.4
+607,Sports,Water Bottle Teal 113,29.51,15.83,13.68
+608,Sports,Cycling Helmet LightSeaGreen 215,60.91,31.17,29.74
+609,Sports,Tennis Racket DarkOliveGreen 161,86.5,47.58,38.92
+610,Sports,Water Bottle Moccasin 374,227.56,176.66,50.9
+611,Sports,Yoga Mat Lavender 251,113.91,75.2,38.71
+612,Sports,Cycling Helmet SpringGreen 400,34.9,18.83,16.07
+613,Sports,Cycling Helmet SlateBlue 853,139.5,81.22,58.28
+614,Sports,Yoga Mat OrangeRed 565,177.12,103.81,73.31
+615,Sports,Water Bottle Bisque 495,166.6,94.38,72.22
+616,Sports,Dumbbell DimGray 661,132.86,81.05,51.81
+617,Sports,Tennis Racket AliceBlue 417,147.68,94.62,53.06
+618,Sports,Yoga Mat SlateGray 624,62.2,35.23,26.97
+619,Sports,Water Bottle RoyalBlue 112,94.71,64.0,30.71
+620,Sports,Tennis Racket PaleGreen 431,43.76,34.38,9.38
+621,Sports,Water Bottle LimeGreen 999,81.4,47.29,34.11
+622,Sports,Dumbbell DarkTurquoise 262,74.49,54.5,19.99
+623,Sports,Water Bottle PapayaWhip 550,21.73,16.55,5.18
+624,Sports,Yoga Mat MediumTurquoise 462,125.58,94.22,31.36
+625,Sports,Yoga Mat OldLace 793,126.49,100.78,25.71
+626,Sports,Dumbbell Maroon 243,102.46,71.76,30.7
+627,Sports,Dumbbell DarkOrchid 940,148.49,112.11,36.38
+628,Sports,Water Bottle MediumPurple 877,28.25,21.39,6.86
+629,Sports,Cycling Helmet AliceBlue 747,68.3,47.08,21.22
+630,Sports,Dumbbell MediumOrchid 520,101.6,53.95,47.65
+631,Sports,Water Bottle MediumSlateBlue 685,141.46,91.86,49.6
+632,Sports,Dumbbell Orchid 993,102.72,75.52,27.2
+633,Sports,Water Bottle DarkOrchid 563,146.42,89.88,56.54
+634,Sports,Cycling Helmet Gray 461,72.77,44.08,28.69
+635,Sports,Cycling Helmet Aquamarine 763,127.69,86.66,41.03
+636,Sports,Tennis Racket LightSteelBlue 611,7.88,5.7,2.18
+637,Sports,Cycling Helmet LightCoral 411,108.75,60.39,48.36
+638,Sports,Dumbbell Navy 337,106.82,65.49,41.33
+639,Sports,Yoga Mat Coral 963,195.86,117.32,78.54
+640,Sports,Water Bottle OrangeRed 309,199.66,157.27,42.39
+641,Sports,Cycling Helmet Orange 126,211.92,166.73,45.19
+642,Sports,Yoga Mat Crimson 407,65.5,50.35,15.15
+643,Sports,Water Bottle MistyRose 547,184.75,122.22,62.53
+644,Sports,Water Bottle Pink 540,196.79,141.32,55.47
+645,Sports,Cycling Helmet LightSalmon 792,113.41,58.09,55.32
+646,Sports,Tennis Racket BurlyWood 169,110.83,55.76,55.07
+647,Sports,Water Bottle LightSeaGreen 612,59.21,36.88,22.33
+648,Sports,Cycling Helmet DarkKhaki 257,155.92,121.39,34.53
+649,Sports,Dumbbell CadetBlue 550,228.81,147.82,80.99
+650,Sports,Water Bottle LightSlateGray 808,213.73,144.53,69.2
+651,Sports,Water Bottle DeepPink 471,178.52,94.2,84.32
+652,Sports,Tennis Racket LightBlue 418,90.9,47.49,43.41
+653,Sports,Water Bottle LightGreen 401,46.82,32.63,14.19
+654,Sports,Tennis Racket PowderBlue 530,195.6,155.91,39.69
+655,Sports,Dumbbell Teal 312,127.21,94.75,32.46
+656,Sports,Water Bottle Maroon 161,212.35,132.44,79.91
+657,Sports,Water Bottle Gold 746,145.45,88.13,57.32
+658,Sports,Yoga Mat Navy 102,165.89,83.48,82.41
+659,Sports,Tennis Racket Pink 411,170.25,113.37,56.88
+660,Sports,Cycling Helmet Black 784,200.59,135.57,65.02
+661,Sports,Yoga Mat PaleGoldenRod 666,51.68,33.56,18.12
+662,Sports,Water Bottle GreenYellow 644,67.69,46.98,20.71
+663,Sports,Water Bottle Cyan 520,236.34,158.9,77.44
+664,Sports,Water Bottle BurlyWood 877,34.35,18.79,15.56
+665,Sports,Water Bottle PaleVioletRed 274,30.92,16.39,14.53
+666,Sports,Water Bottle RoyalBlue 540,119.45,76.48,42.97
+667,Sports,Yoga Mat DarkSlateGray 692,156.29,110.24,46.05
+668,Sports,Tennis Racket LightSlateGray 382,39.52,22.59,16.93
+669,Sports,Dumbbell SlateBlue 979,13.9,9.57,4.33
+670,Sports,Water Bottle BurlyWood 738,20.86,11.63,9.23
+671,Sports,Cycling Helmet DarkSalmon 505,10.83,6.13,4.7
+672,Sports,Water Bottle FloralWhite 155,182.57,93.69,88.88
+673,Sports,Water Bottle SeaShell 263,61.29,34.74,26.55
+674,Sports,Water Bottle PapayaWhip 987,203.49,120.96,82.53
+675,Sports,Cycling Helmet MediumSpringGreen 607,76.37,51.99,24.38
+676,Sports,Yoga Mat LightSkyBlue 835,62.35,38.47,23.88
+677,Sports,Water Bottle Lime 996,57.39,34.02,23.37
+678,Sports,Cycling Helmet LightCyan 189,11.49,8.74,2.75
+679,Sports,Dumbbell LightGoldenRodYellow 107,45.52,27.93,17.59
+680,Sports,Tennis Racket PaleGreen 443,97.68,59.47,38.21
+681,Sports,Water Bottle LawnGreen 766,207.35,124.57,82.78
+682,Sports,Yoga Mat LimeGreen 459,228.06,142.92,85.14
+683,Sports,Water Bottle SkyBlue 390,62.82,35.01,27.81
+684,Sports,Tennis Racket OrangeRed 780,61.04,31.16,29.88
+685,Fashion,T-shirt DarkOrchid 822,58.1,31.77,26.33
+686,Fashion,Jeans FireBrick 955,20.37,11.83,8.54
+687,Fashion,Socks DodgerBlue 956,25.71,16.27,9.44
+688,Fashion,Socks Crimson 461,128.41,70.34,58.07
+689,Fashion,Jeans HoneyDew 694,115.9,71.05,44.85
+690,Fashion,Jeans SteelBlue 309,51.41,33.05,18.36
+691,Fashion,Jeans SpringGreen 823,136.52,95.91,40.61
+692,Fashion,Sneakers Indigo 476,96.71,61.13,35.58
+693,Fashion,Dress RoyalBlue 317,43.67,29.81,13.86
+694,Fashion,Jeans MediumSeaGreen 625,138.65,74.43,64.22
+695,Fashion,T-shirt RoyalBlue 890,88.62,51.5,37.12
+696,Fashion,Socks Pink 681,64.69,45.1,19.59
+697,Fashion,Jeans DarkSlateGray 188,53.46,32.98,20.48
+698,Fashion,Hoodie GoldenRod 428,33.17,25.06,8.11
+699,Fashion,Jeans LemonChiffon 675,106.85,56.92,49.93
+700,Fashion,Sneakers DarkGoldenRod 297,128.45,93.45,35.0
+701,Fashion,T-shirt ForestGreen 395,115.33,60.71,54.62
+702,Fashion,Jeans MediumSpringGreen 464,130.22,80.69,49.53
+703,Fashion,Jacket DarkGoldenRod 743,134.39,85.92,48.47
+704,Fashion,Hoodie MediumAquaMarine 383,136.96,73.91,63.05
+705,Fashion,Jeans LawnGreen 779,10.81,7.61,3.2
+706,Fashion,Hoodie NavajoWhite 774,59.62,37.19,22.43
+707,Fashion,Hoodie LightGoldenRodYellow 967,112.39,64.57,47.82
+708,Fashion,Jacket Green 286,59.73,41.14,18.59
+709,Fashion,Sneakers Beige 851,23.79,18.41,5.38
+710,Fashion,Jeans PaleVioletRed 140,114.41,58.59,55.82
+711,Fashion,Dress OliveDrab 410,30.9,17.29,13.61
+712,Fashion,Jeans PaleVioletRed 418,64.07,32.79,31.28
+713,Fashion,Hoodie Violet 959,103.14,57.13,46.01
+714,Fashion,Jeans HoneyDew 360,92.8,66.35,26.45
+715,Fashion,Jacket OldLace 100,107.97,72.62,35.35
+716,Fashion,T-shirt LightPink 393,132.86,97.38,35.48
+717,Fashion,T-shirt MediumSlateBlue 812,139.06,93.94,45.12
+718,Fashion,T-shirt Chocolate 138,154.07,108.51,45.56
+719,Fashion,Socks SpringGreen 453,54.64,40.05,14.59
+720,Fashion,Hoodie LightSeaGreen 861,144.9,90.59,54.31
+721,Fashion,Jacket MistyRose 326,157.72,107.97,49.75
+722,Fashion,Sneakers DarkSalmon 534,86.31,52.19,34.12
+723,Fashion,Jacket SteelBlue 856,147.41,104.3,43.11
+724,Fashion,Hoodie Wheat 563,132.21,91.02,41.19
+725,Fashion,Dress IndianRed 538,14.56,10.33,4.23
+726,Fashion,Hoodie DarkGoldenRod 230,83.96,65.36,18.6
+727,Fashion,Jacket LightPink 819,121.89,62.54,59.35
+728,Fashion,Socks LightBlue 659,128.53,74.34,54.19
+729,Fashion,Jeans OliveDrab 656,153.36,106.01,47.35
+730,Fashion,Sneakers PaleGoldenRod 466,44.19,22.89,21.3
+731,Fashion,Sneakers RosyBrown 418,68.75,38.53,30.22
+732,Fashion,Jeans Plum 786,27.03,19.25,7.78
+733,Fashion,Jacket Magenta 627,42.4,24.28,18.12
+734,Fashion,Hoodie Beige 459,73.83,57.64,16.19
+735,Fashion,Hoodie DarkSalmon 245,51.73,39.59,12.14
+736,Fashion,Dress BlanchedAlmond 934,91.76,55.06,36.7
+737,Fashion,T-shirt Peru 273,89.48,65.16,24.32
+738,Fashion,Hoodie Sienna 572,107.42,73.0,34.42
+739,Fashion,Socks SlateGray 217,122.53,91.81,30.72
+740,Fashion,Hoodie AliceBlue 311,50.2,30.53,19.67
+741,Fashion,T-shirt Cornsilk 301,15.47,9.04,6.43
+742,Fashion,T-shirt OrangeRed 215,112.74,71.53,41.21
+743,Fashion,Jeans Wheat 471,55.54,35.57,19.97
+744,Fashion,Sneakers SeaGreen 111,31.81,16.59,15.22
+745,Fashion,Jacket RosyBrown 185,156.81,113.7,43.11
+746,Fashion,Hoodie LightBlue 677,115.1,91.4,23.7
+747,Fashion,Sneakers DarkMagenta 544,22.82,14.76,8.06
+748,Fashion,Jacket Ivory 108,35.11,23.27,11.84
+749,Fashion,Sneakers DeepSkyBlue 742,145.79,101.09,44.7
+750,Fashion,Dress DeepPink 357,148.18,103.1,45.08
+751,Fashion,Hoodie Turquoise 128,43.63,23.63,20.0
+752,Fashion,T-shirt DarkMagenta 403,123.79,93.07,30.72
+753,Fashion,Sneakers Salmon 966,34.49,23.85,10.64
+754,Fashion,Hoodie DarkBlue 950,31.87,23.44,8.43
+755,Fashion,Sneakers BlueViolet 288,118.92,71.12,47.8
+756,Fashion,Hoodie AliceBlue 477,131.5,78.38,53.12
+757,Fashion,Jeans DarkSalmon 951,89.92,54.92,35.0
+758,Fashion,Sneakers Lavender 680,42.63,21.84,20.79
+759,Fashion,Socks Blue 822,101.61,75.79,25.82
+760,Fashion,Jacket LimeGreen 606,143.62,112.53,31.09
+761,Fashion,Jacket DarkSalmon 406,82.09,44.92,37.17
+762,Fashion,Dress LightCoral 804,94.46,49.5,44.96
+763,Fashion,Jeans Wheat 511,31.14,19.71,11.43
+764,Fashion,T-shirt PowderBlue 590,154.82,116.92,37.9
+765,Fashion,Jeans DarkOliveGreen 132,39.43,24.12,15.31
+766,Fashion,Socks DarkGreen 623,98.96,74.22,24.74
+767,Fashion,Jacket Cornsilk 156,28.04,14.62,13.42
+768,Fashion,Dress Lime 164,114.13,87.56,26.57
+769,Fashion,Jacket Violet 280,7.66,6.02,1.64
+770,Fashion,Hoodie GoldenRod 553,31.27,18.41,12.86
+771,Fashion,Socks Orange 300,91.77,55.47,36.3
+772,Fashion,Jacket LightGoldenRodYellow 571,19.22,11.48,7.74
+773,Fashion,Jacket Ivory 986,153.65,118.71,34.94
+774,Fashion,Jeans AliceBlue 734,154.11,121.53,32.58
+775,Fashion,T-shirt Aqua 792,129.35,67.01,62.34
+776,Fashion,Sneakers WhiteSmoke 684,98.72,58.16,40.56
+777,Fashion,Jacket LimeGreen 762,150.84,97.18,53.66
+778,Fashion,Jeans Salmon 748,51.72,31.19,20.53
+779,Fashion,T-shirt LightSeaGreen 857,134.96,76.49,58.47
+780,Fashion,Jacket Maroon 692,111.18,60.49,50.69
+781,Fashion,Sneakers LemonChiffon 468,90.49,70.85,19.64
+782,Fashion,Dress Sienna 367,42.76,27.04,15.72
+783,Fashion,T-shirt Violet 307,40.79,32.25,8.54
+784,Fashion,Dress LavenderBlush 957,120.06,68.0,52.06
+785,Fashion,Sneakers LightBlue 786,104.86,58.33,46.53
+786,Fashion,Sneakers Black 569,113.88,64.69,49.19
+787,Fashion,Jeans PaleVioletRed 853,88.42,62.69,25.73
+788,Fashion,Dress Linen 971,144.24,96.65,47.59
+789,Fashion,Jacket Chartreuse 237,109.38,80.95,28.43
+790,Fashion,Socks Beige 958,82.63,53.89,28.74
+791,Fashion,Socks GoldenRod 838,150.12,103.28,46.84
+792,Fashion,Dress SpringGreen 501,21.8,16.33,5.47
+793,Fashion,Dress PeachPuff 676,32.3,25.45,6.85
+794,Fashion,Jacket Cyan 894,123.87,67.02,56.85
+795,Fashion,Dress LightCyan 481,15.05,8.6,6.45
+796,Fashion,T-shirt Khaki 318,8.62,5.85,2.77
+797,Fashion,Jacket Peru 536,51.82,36.91,14.91
+798,Fashion,T-shirt NavajoWhite 676,100.54,76.57,23.97
+799,Fashion,T-shirt Khaki 272,145.49,110.75,34.74
+800,Fashion,Sneakers Snow 881,119.38,71.92,47.46
+801,Fashion,Hoodie BlanchedAlmond 225,109.54,81.9,27.64
+802,Fashion,Jeans MediumSlateBlue 465,62.9,45.36,17.54
+803,Fashion,Hoodie PeachPuff 461,80.49,59.96,20.53
+804,Fashion,T-shirt MistyRose 717,60.28,36.06,24.22
+805,Fashion,T-shirt Orchid 348,11.5,8.9,2.6
+806,Fashion,Sneakers Gray 121,60.07,42.54,17.53
+807,Fashion,Socks AntiqueWhite 910,156.29,98.77,57.52
+808,Fashion,T-shirt LightSteelBlue 364,80.35,41.96,38.39
+809,Fashion,Jeans Tan 994,29.11,22.69,6.42
+810,Fashion,Hoodie CornflowerBlue 702,107.88,81.01,26.87
+811,Fashion,Sneakers GreenYellow 927,87.99,62.2,25.79
+812,Fashion,Sneakers Snow 450,150.23,75.74,74.49
+813,Fashion,Jeans Green 132,80.22,51.75,28.47
+814,Fashion,Socks Magenta 735,133.3,69.63,63.67
+815,Fashion,Socks GoldenRod 963,104.11,70.79,33.32
+816,Fashion,Jacket Lavender 559,153.08,108.36,44.72
+817,Fashion,Jacket SeaGreen 629,41.09,32.35,8.74
+818,Fashion,T-shirt Indigo 418,61.07,40.21,20.86
+819,Fashion,Jeans LightGray 273,95.69,49.1,46.59
+820,Fashion,Socks LightYellow 690,61.07,39.11,21.96
+821,Fashion,Jacket DarkMagenta 106,65.15,39.49,25.66
+822,Fashion,Sneakers Snow 121,94.17,56.52,37.65
+823,Fashion,Jeans GhostWhite 146,76.01,60.5,15.51
+824,Fashion,Hoodie Ivory 379,28.44,19.95,8.49
+825,Fashion,Jacket SlateBlue 368,47.78,31.05,16.73
+826,Fashion,Sneakers PapayaWhip 242,92.62,60.99,31.63
+827,Fashion,Hoodie Chartreuse 889,11.49,7.68,3.81
+828,Fashion,T-shirt DarkViolet 748,138.65,101.53,37.12
+829,Fashion,Dress OrangeRed 388,102.58,62.46,40.12
+830,Fashion,Socks CadetBlue 244,126.95,96.72,30.23
+831,Fashion,Hoodie HotPink 449,17.25,13.6,3.65
+832,Fashion,Hoodie Bisque 351,61.33,46.37,14.96
+833,Fashion,Sneakers DarkTurquoise 442,138.72,99.15,39.57
+834,Fashion,T-shirt PapayaWhip 901,113.14,79.37,33.77
+835,Fashion,Jacket CadetBlue 928,82.73,63.56,19.17
+836,Fashion,Jeans Chocolate 310,157.49,85.87,71.62
+837,Fashion,T-shirt GhostWhite 514,141.13,98.99,42.14
+838,Fashion,Jacket OrangeRed 272,66.4,48.59,17.81
+839,Fashion,Dress RoyalBlue 415,16.38,9.67,6.71
+840,Fashion,Sneakers Maroon 448,116.54,77.55,38.99
+841,Fashion,T-shirt DarkOliveGreen 181,146.06,98.58,47.48
+842,Fashion,Dress Cyan 579,33.43,22.54,10.89
+843,Fashion,Sneakers FireBrick 838,153.54,108.56,44.98
+844,Fashion,Socks MediumPurple 426,146.17,109.86,36.31
+845,Fashion,Jeans Gold 123,48.17,27.81,20.36
+846,Fashion,Socks GhostWhite 821,31.28,18.15,13.13
+847,Fashion,T-shirt Violet 305,39.44,24.44,15.0
+848,Fashion,Dress SeaGreen 201,49.19,32.0,17.19
+849,Fashion,Jeans BlanchedAlmond 232,42.98,22.22,20.76
+850,Fashion,Dress Magenta 935,13.69,7.15,6.54
+851,Fashion,Dress OldLace 292,58.07,31.41,26.66
+852,Fashion,Sneakers Navy 755,87.76,66.93,20.83
+853,Fashion,Sneakers MediumPurple 434,146.3,82.47,63.83
+854,Fashion,Socks Red 515,119.98,83.34,36.64
+855,Fashion,Dress FloralWhite 158,109.3,65.73,43.57
+856,Books,Paperback DarkMagenta 727,31.93,16.8,15.13
+857,Books,Paperback AliceBlue 509,31.18,24.83,6.35
+858,Books,Paperback Cyan 126,37.28,28.41,8.87
+859,Books,Paperback LightSeaGreen 157,23.31,18.57,4.74
+860,Books,Paperback Cyan 437,25.17,18.05,7.12
+861,Books,Hardcover MediumVioletRed 246,5.84,3.19,2.65
+862,Books,E-book PeachPuff 933,30.86,16.26,14.6
+863,Books,Paperback DarkRed 702,18.08,11.96,6.12
+864,Books,E-book HoneyDew 688,8.07,6.41,1.66
+865,Books,Paperback Olive 932,10.91,7.48,3.43
+866,Books,E-book MintCream 762,20.11,10.25,9.86
+867,Books,Paperback Magenta 823,26.57,17.66,8.91
+868,Books,Paperback Plum 642,23.14,14.08,9.06
+869,Books,Paperback DarkCyan 587,7.27,3.65,3.62
+870,Books,Hardcover BurlyWood 471,26.7,19.55,7.15
+871,Books,Hardcover Sienna 874,39.11,22.23,16.88
+872,Books,Hardcover Gray 225,37.16,25.54,11.62
+873,Books,Hardcover Navy 896,22.54,12.66,9.88
+874,Books,Hardcover Yellow 855,11.99,8.18,3.81
+875,Books,Hardcover RosyBrown 976,35.89,27.32,8.57
+876,Books,Hardcover GoldenRod 826,21.99,13.31,8.68
+877,Books,Hardcover MediumBlue 318,18.76,14.22,4.54
+878,Books,E-book Moccasin 498,36.25,27.92,8.33
+879,Books,Paperback Sienna 127,10.25,7.55,2.7
+880,Books,Hardcover Black 926,26.88,13.56,13.32
+881,Books,E-book PaleVioletRed 459,36.29,25.49,10.8
+882,Books,Hardcover LightBlue 484,10.84,6.64,4.2
+883,Books,E-book PaleGreen 357,25.65,14.55,11.1
+884,Books,Hardcover BlueViolet 336,12.11,7.63,4.48
+885,Books,Paperback OldLace 758,9.91,7.21,2.7
+886,Books,Paperback BlanchedAlmond 321,13.45,10.74,2.71
+887,Books,E-book SandyBrown 990,31.73,20.41,11.32
+888,Books,Paperback Coral 407,37.8,20.45,17.35
+889,Books,Paperback Chocolate 993,5.66,2.84,2.82
+890,Books,Hardcover LightCyan 711,8.37,5.9,2.47
+891,Books,Paperback GoldenRod 900,10.25,5.29,4.96
+892,Books,Hardcover Coral 147,33.98,24.49,9.49
+893,Books,Paperback MediumSlateBlue 404,9.14,6.94,2.2
+894,Books,E-book MistyRose 109,3.28,1.75,1.53
+895,Books,Hardcover LightPink 853,36.22,19.75,16.47
+896,Books,Paperback MediumSeaGreen 799,5.99,3.29,2.7
+897,Books,Paperback Brown 781,5.72,3.44,2.28
+898,Books,E-book LightGray 133,17.1,10.27,6.83
+899,Books,E-book MediumAquaMarine 806,11.08,8.18,2.9
+900,Books,Hardcover LightSalmon 337,3.78,2.46,1.32
+901,Books,E-book Lime 120,18.35,9.76,8.59
+902,Books,Hardcover AliceBlue 999,39.16,23.3,15.86
+903,Books,Hardcover Coral 239,6.84,4.42,2.42
+904,Books,E-book Bisque 801,18.28,10.12,8.16
+905,Books,E-book Lavender 612,7.86,5.67,2.19
+906,Books,Hardcover DarkMagenta 179,22.05,16.57,5.48
+907,Books,Paperback Sienna 329,38.4,29.03,9.37
+908,Books,E-book SeaGreen 115,5.06,3.59,1.47
+909,Books,Paperback OliveDrab 301,12.36,9.76,2.6
+910,Books,E-book LightCoral 471,4.15,3.06,1.09
+911,Books,Paperback Plum 768,2.77,1.95,0.82
+912,Books,Paperback Snow 806,22.57,15.0,7.57
+913,Books,Paperback DarkSeaGreen 834,38.84,29.61,9.23
+914,Books,Paperback SpringGreen 529,17.2,10.24,6.96
+915,Books,Paperback Gainsboro 494,38.5,23.72,14.78
+916,Books,Paperback Aqua 750,32.22,24.79,7.43
+917,Books,Hardcover LimeGreen 360,11.25,7.32,3.93
+918,Books,E-book DeepPink 346,25.05,15.36,9.69
+919,Books,Hardcover LavenderBlush 735,27.0,14.2,12.8
+920,Books,Hardcover MediumOrchid 810,36.1,18.59,17.51
+921,Books,E-book MediumAquaMarine 662,14.42,10.0,4.42
+922,Books,E-book Salmon 100,14.09,11.15,2.94
+923,Books,Paperback MistyRose 622,30.08,22.74,7.34
+924,Books,Paperback Cyan 340,24.36,19.45,4.91
+925,Books,E-book Thistle 463,31.75,24.16,7.59
+926,Books,E-book Gray 372,4.75,3.76,0.99
+927,Books,E-book OrangeRed 173,26.86,20.09,6.77
+928,Books,E-book DimGray 727,31.97,22.36,9.61
+929,Books,Paperback LightBlue 978,12.11,9.11,3.0
+930,Books,E-book PaleTurquoise 684,15.29,10.35,4.94
+931,Books,Hardcover Coral 875,39.48,20.52,18.96
+932,Books,E-book BlanchedAlmond 273,15.89,8.92,6.97
+933,Books,Paperback SkyBlue 941,11.23,6.2,5.03
+934,Books,E-book YellowGreen 947,19.46,13.47,5.99
+935,Books,E-book MediumOrchid 490,34.59,17.74,16.85
+936,Books,Paperback DodgerBlue 225,33.27,24.8,8.47
+937,Books,Paperback Pink 205,8.08,4.65,3.43
+938,Books,Paperback DarkKhaki 633,15.61,11.57,4.04
+939,Books,Paperback Cornsilk 505,19.18,10.1,9.08
+940,Books,Paperback LightGray 560,39.39,27.91,11.48
+941,Books,E-book DarkBlue 877,20.13,14.88,5.25
+942,Books,E-book HoneyDew 475,7.93,5.59,2.34
+943,Books,Paperback DarkGray 479,21.7,12.4,9.3
+944,Books,E-book PeachPuff 118,14.99,9.21,5.78
+945,Books,E-book SpringGreen 159,9.83,6.6,3.23
+946,Books,E-book RosyBrown 381,9.0,6.44,2.56
+947,Books,Paperback ForestGreen 548,11.86,6.87,4.99
+948,Books,Hardcover Lavender 190,21.87,14.17,7.7
+949,Books,Hardcover DarkSlateBlue 397,7.13,5.62,1.51
+950,Books,E-book PapayaWhip 834,31.37,24.35,7.02
+951,Books,Paperback Salmon 871,16.32,8.37,7.95
+952,Books,Paperback LavenderBlush 722,38.38,24.15,14.23
+953,Books,Paperback WhiteSmoke 692,15.45,9.51,5.94
+954,Books,Hardcover DarkRed 972,36.71,20.47,16.24
+955,Books,E-book LightYellow 308,23.91,12.41,11.5
+956,Books,Paperback LightYellow 556,34.31,17.98,16.33
+957,Books,Paperback LightSeaGreen 758,16.97,10.59,6.38
+958,Books,Hardcover LightGreen 573,6.38,4.27,2.11
+959,Books,E-book Navy 584,33.54,20.94,12.6
+960,Books,Hardcover LightCyan 603,35.43,22.39,13.04
+961,Books,Hardcover LightGoldenRodYellow 786,21.37,15.97,5.4
+962,Books,Hardcover Gray 141,29.86,18.53,11.33
+963,Books,E-book Purple 496,13.29,7.96,5.33
+964,Books,Paperback LightBlue 178,6.75,3.82,2.93
+965,Books,E-book GhostWhite 190,32.72,17.36,15.36
+966,Books,Hardcover LemonChiffon 797,23.33,12.05,11.28
+967,Books,Hardcover LavenderBlush 156,28.77,18.55,10.22
+968,Books,E-book DeepSkyBlue 697,28.03,17.53,10.5
+969,Books,Hardcover LightSkyBlue 992,39.43,29.38,10.05
+970,Books,E-book Gold 630,7.77,4.67,3.1
+971,Books,Hardcover MediumOrchid 632,9.28,6.14,3.14
+972,Books,Paperback Coral 779,5.59,3.44,2.15
+973,Books,Paperback Orchid 530,23.0,15.03,7.97
+974,Books,E-book LightCoral 987,4.27,2.52,1.75
+975,Books,Paperback LemonChiffon 363,32.15,24.33,7.82
+976,Books,Paperback Tan 649,9.87,5.09,4.78
+977,Books,E-book Violet 600,16.25,10.39,5.86
+978,Books,E-book Lavender 920,24.05,14.66,9.39
+979,Books,Paperback DarkGreen 669,9.8,7.61,2.19
+980,Books,E-book SandyBrown 645,4.27,2.54,1.73
+981,Books,Hardcover Blue 431,17.55,11.76,5.79
+982,Books,Hardcover DarkKhaki 398,12.53,9.26,3.27
+983,Books,Hardcover AntiqueWhite 706,28.76,21.3,7.46
+984,Books,E-book Sienna 555,19.25,15.03,4.22
+985,Books,Hardcover Lavender 544,34.97,18.09,16.88
+986,Books,E-book RosyBrown 173,6.99,3.78,3.21
+987,Books,E-book Navy 838,20.83,10.51,10.32
+988,Books,E-book BlueViolet 326,29.74,16.34,13.4
+989,Books,E-book LightYellow 921,29.12,21.1,8.02
+990,Books,Hardcover Lavender 896,22.21,12.17,10.04
+991,Books,E-book DarkOrchid 197,10.05,5.32,4.73
+992,Books,Hardcover BurlyWood 524,31.49,24.73,6.76
+993,Books,Hardcover Gold 553,26.84,15.49,11.35
+994,Books,E-book GoldenRod 812,18.14,13.79,4.35
+995,Books,Hardcover Crimson 400,3.92,2.94,0.98
+996,Books,Hardcover Navy 823,34.85,25.75,9.1
+997,Books,E-book Thistle 364,29.08,17.24,11.84
+998,Books,Paperback Fuchsia 918,22.74,12.84,9.9
+999,Books,E-book RosyBrown 133,38.76,23.93,14.83
+1000,Books,Paperback LightGoldenRodYellow 328,16.48,11.41,5.07
+1001,Books,E-book AntiqueWhite 575,22.63,11.95,10.68
+1002,Books,Hardcover DarkMagenta 795,29.41,18.5,10.91
+1003,Books,Paperback MediumVioletRed 225,6.62,4.95,1.67
+1004,Books,E-book IndianRed 636,36.66,29.29,7.37
+1005,Books,E-book Blue 118,5.08,3.29,1.79
+1006,Books,Paperback NavajoWhite 305,35.39,27.39,8.0
+1007,Books,Paperback MediumSpringGreen 697,12.77,7.54,5.23
+1008,Books,E-book DarkTurquoise 581,30.45,17.06,13.39
+1009,Books,Paperback Brown 332,30.88,22.53,8.35
+1010,Books,E-book GreenYellow 713,36.7,18.71,17.99
+1011,Books,Hardcover LightCyan 255,38.29,23.1,15.19
+1012,Books,E-book Blue 458,13.51,7.45,6.06
+1013,Books,Paperback GreenYellow 472,20.23,12.12,8.11
+1014,Books,Hardcover Aqua 928,6.44,4.83,1.61
+1015,Books,Hardcover MediumOrchid 864,29.24,18.61,10.63
+1016,Books,E-book PaleTurquoise 502,6.56,3.6,2.96
+1017,Books,Paperback Navy 693,3.71,1.9,1.81
+1018,Books,Hardcover GhostWhite 525,17.7,12.55,5.15
+1019,Books,E-book Magenta 845,33.46,17.49,15.97
+1020,Books,E-book Crimson 778,29.63,18.01,11.62
+1021,Books,Hardcover GreenYellow 994,14.69,11.05,3.64
+1022,Books,Paperback BlanchedAlmond 209,13.64,7.88,5.76
+1023,Books,Hardcover Snow 648,6.71,4.36,2.35
+1024,Books,E-book SkyBlue 267,6.74,4.31,2.43
+1025,Books,E-book Coral 475,22.25,14.51,7.74
+1026,Books,Hardcover PaleTurquoise 230,12.89,8.6,4.29
+1027,Toys,Board Game DarkGreen 345,47.22,31.18,16.04
+1028,Toys,Puzzle Orchid 600,5.62,4.4,1.22
+1029,Toys,Building Blocks DeepSkyBlue 189,17.07,12.35,4.72
+1030,Toys,Board Game White 131,13.72,7.95,5.77
+1031,Toys,Doll DarkGoldenRod 398,27.73,18.18,9.55
+1032,Toys,Building Blocks DodgerBlue 692,56.8,29.84,26.96
+1033,Toys,Board Game Orchid 902,18.41,12.5,5.91
+1034,Toys,Building Blocks LightPink 351,46.29,24.01,22.28
+1035,Toys,Puzzle PaleTurquoise 142,39.77,31.61,8.16
+1036,Toys,Board Game LightSkyBlue 934,40.88,28.93,11.95
+1037,Toys,Action Figure Linen 572,24.73,18.38,6.35
+1038,Toys,Building Blocks PapayaWhip 521,58.57,29.47,29.1
+1039,Toys,Doll CadetBlue 251,6.63,4.88,1.75
+1040,Toys,Building Blocks Magenta 452,44.42,24.23,20.19
+1041,Toys,Board Game MintCream 802,16.65,12.95,3.7
+1042,Toys,Action Figure PapayaWhip 102,46.17,24.01,22.16
+1043,Toys,Doll PapayaWhip 437,6.94,4.57,2.37
+1044,Toys,Puzzle Azure 303,48.67,33.63,15.04
+1045,Toys,Puzzle Moccasin 194,54.18,39.87,14.31
+1046,Toys,Action Figure Gray 604,38.81,28.76,10.05
+1047,Toys,Doll OrangeRed 410,12.63,9.46,3.17
+1048,Toys,Puzzle PaleGreen 921,48.29,36.21,12.08
+1049,Toys,Building Blocks GreenYellow 755,14.37,8.85,5.52
+1050,Toys,Building Blocks AntiqueWhite 644,22.21,17.51,4.7
+1051,Toys,Puzzle PowderBlue 921,8.71,6.41,2.3
+1052,Toys,Action Figure DimGray 345,48.62,36.67,11.95
+1053,Toys,Board Game Peru 998,39.09,26.13,12.96
+1054,Toys,Doll DarkOrange 827,38.35,29.92,8.43
+1055,Toys,Puzzle DarkGoldenRod 912,27.66,20.33,7.33
+1056,Toys,Action Figure PaleGreen 189,53.02,32.97,20.05
+1057,Toys,Board Game Moccasin 447,42.88,32.2,10.68
+1058,Toys,Building Blocks Salmon 412,57.6,36.17,21.43
+1059,Toys,Puzzle DodgerBlue 213,22.3,15.19,7.11
+1060,Toys,Doll DarkSeaGreen 568,29.21,19.91,9.3
+1061,Toys,Board Game Aquamarine 462,24.35,13.74,10.61
+1062,Toys,Doll CadetBlue 399,54.12,37.11,17.01
+1063,Toys,Action Figure DarkTurquoise 818,9.88,5.74,4.14
+1064,Toys,Doll Orchid 347,28.56,18.89,9.67
+1065,Toys,Puzzle DarkCyan 484,17.39,11.97,5.42
+1066,Toys,Board Game NavajoWhite 254,27.52,16.51,11.01
+1067,Toys,Action Figure Tan 935,14.53,8.79,5.74
+1068,Toys,Building Blocks FloralWhite 415,56.3,44.37,11.93
+1069,Toys,Doll DarkViolet 909,23.36,17.82,5.54
+1070,Toys,Building Blocks MediumVioletRed 266,15.82,11.85,3.97
+1071,Toys,Doll LightSkyBlue 279,35.56,17.78,17.78
+1072,Toys,Puzzle DodgerBlue 928,59.98,38.17,21.81
+1073,Toys,Action Figure Turquoise 665,47.8,33.6,14.2
+1074,Toys,Building Blocks FloralWhite 871,43.68,23.61,20.07
+1075,Toys,Action Figure CornflowerBlue 738,43.69,22.84,20.85
+1076,Toys,Action Figure DarkMagenta 470,30.7,24.17,6.53
+1077,Toys,Action Figure OliveDrab 484,43.39,29.93,13.46
+1078,Toys,Building Blocks SlateGray 770,52.01,26.94,25.07
+1079,Toys,Doll Gray 118,33.58,23.76,9.82
+1080,Toys,Puzzle LimeGreen 221,55.91,42.85,13.06
+1081,Toys,Building Blocks DarkSalmon 624,26.79,15.89,10.9
+1082,Toys,Board Game Brown 135,47.35,34.33,13.02
+1083,Toys,Action Figure SkyBlue 377,32.94,16.54,16.4
+1084,Toys,Board Game Maroon 620,15.71,12.18,3.53
+1085,Toys,Puzzle CadetBlue 703,63.07,34.82,28.25
+1086,Toys,Action Figure Orange 891,41.41,23.71,17.7
+1087,Toys,Building Blocks DarkCyan 517,6.25,4.16,2.09
+1088,Toys,Puzzle DodgerBlue 489,51.79,36.41,15.38
+1089,Toys,Doll Indigo 807,61.04,43.51,17.53
+1090,Toys,Action Figure PaleGreen 607,23.69,17.77,5.92
+1091,Toys,Puzzle Gray 243,51.14,30.9,20.24
+1092,Toys,Board Game Sienna 266,34.9,26.64,8.26
+1093,Toys,Action Figure Gainsboro 419,47.91,26.4,21.51
+1094,Toys,Puzzle IndianRed 895,39.07,30.92,8.15
+1095,Toys,Action Figure BlueViolet 416,60.99,33.91,27.08
+1096,Toys,Doll PaleGoldenRod 548,16.27,9.7,6.57
+1097,Toys,Doll Tomato 503,11.08,6.4,4.68
+1098,Toys,Action Figure DimGray 373,27.28,21.53,5.75
+1099,Toys,Puzzle OliveDrab 561,16.66,12.87,3.79
+1100,Toys,Building Blocks MintCream 897,53.68,37.1,16.58
+1101,Toys,Action Figure DarkRed 648,7.31,4.27,3.04
+1102,Toys,Doll DeepPink 521,43.4,32.75,10.65
+1103,Toys,Puzzle LightBlue 505,20.84,12.69,8.15
+1104,Toys,Building Blocks GoldenRod 224,52.15,39.4,12.75
+1105,Toys,Action Figure BlueViolet 644,31.02,15.62,15.4
+1106,Toys,Building Blocks Blue 468,22.6,15.38,7.22
+1107,Toys,Action Figure MediumBlue 996,62.06,47.53,14.53
+1108,Toys,Building Blocks DarkOrchid 948,10.37,7.06,3.31
+1109,Toys,Doll Orange 414,53.52,38.19,15.33
+1110,Toys,Board Game SaddleBrown 749,42.43,33.53,8.9
+1111,Toys,Puzzle Linen 908,50.02,30.93,19.09
+1112,Toys,Action Figure PeachPuff 444,28.12,18.28,9.84
+1113,Toys,Action Figure Linen 246,55.31,39.47,15.84
+1114,Toys,Building Blocks LightBlue 395,47.75,29.8,17.95
+1115,Toys,Board Game Peru 523,17.2,12.12,5.08
+1116,Toys,Puzzle Orange 783,34.1,25.76,8.34
+1117,Toys,Board Game NavajoWhite 687,38.52,23.93,14.59
+1118,Toys,Action Figure RosyBrown 973,50.65,35.64,15.01
+1119,Toys,Board Game SteelBlue 872,13.58,9.53,4.05
+1120,Toys,Board Game Purple 134,34.0,26.16,7.84
+1121,Toys,Doll Fuchsia 821,56.11,30.26,25.85
+1122,Toys,Doll Beige 168,40.53,23.61,16.92
+1123,Toys,Building Blocks AliceBlue 722,40.1,26.17,13.93
+1124,Toys,Board Game SlateGray 468,57.58,34.14,23.44
+1125,Toys,Building Blocks SeaGreen 468,61.73,45.72,16.01
+1126,Toys,Puzzle LavenderBlush 958,45.63,23.8,21.83
+1127,Toys,Action Figure RosyBrown 882,17.51,11.15,6.36
+1128,Toys,Board Game Salmon 556,30.87,20.1,10.77
+1129,Toys,Building Blocks Fuchsia 140,37.18,27.59,9.59
+1130,Toys,Building Blocks Sienna 329,53.11,28.31,24.8
+1131,Toys,Action Figure PaleGoldenRod 438,41.54,25.0,16.54
+1132,Toys,Building Blocks DarkMagenta 912,37.98,21.47,16.51
+1133,Toys,Board Game CornflowerBlue 691,21.21,16.8,4.41
+1134,Toys,Building Blocks DarkSalmon 277,46.43,26.32,20.11
+1135,Toys,Puzzle MintCream 483,52.14,30.26,21.88
+1136,Toys,Puzzle Plum 191,60.54,35.24,25.3
+1137,Toys,Building Blocks Moccasin 702,11.31,6.98,4.33
+1138,Toys,Doll DarkGoldenRod 156,17.96,13.66,4.3
+1139,Toys,Action Figure Red 357,60.94,36.49,24.45
+1140,Toys,Puzzle Tan 541,42.26,28.42,13.84
+1141,Toys,Doll Teal 732,61.4,46.92,14.48
+1142,Toys,Doll BlueViolet 214,15.89,10.88,5.01
+1143,Toys,Doll BlueViolet 178,14.42,10.49,3.93
+1144,Toys,Building Blocks DarkSeaGreen 909,5.7,4.18,1.52
+1145,Toys,Board Game DarkBlue 873,49.95,27.99,21.96
+1146,Toys,Action Figure Maroon 857,48.45,38.01,10.44
+1147,Toys,Building Blocks Teal 310,46.8,24.28,22.52
+1148,Toys,Doll Cyan 839,5.5,4.17,1.33
+1149,Toys,Building Blocks CadetBlue 267,20.16,12.23,7.93
+1150,Toys,Building Blocks Tan 413,41.7,33.25,8.45
+1151,Toys,Puzzle OldLace 463,7.32,4.04,3.28
+1152,Toys,Doll DarkSlateBlue 565,57.29,42.47,14.82
+1153,Toys,Puzzle Bisque 472,24.79,18.78,6.01
+1154,Toys,Doll Coral 445,33.16,17.4,15.76
+1155,Toys,Action Figure DarkOliveGreen 231,32.58,24.32,8.26
+1156,Toys,Puzzle GoldenRod 498,35.62,20.49,15.13
+1157,Toys,Board Game DarkSeaGreen 297,25.42,17.72,7.7
+1158,Toys,Action Figure SlateGray 547,60.0,47.65,12.35
+1159,Toys,Doll LightSlateGray 547,14.15,10.88,3.27
+1160,Toys,Board Game FireBrick 845,12.83,6.84,5.99
+1161,Toys,Building Blocks Indigo 932,35.79,18.19,17.6
+1162,Toys,Puzzle Coral 686,31.84,16.34,15.5
+1163,Toys,Building Blocks MediumVioletRed 446,58.17,44.07,14.1
+1164,Toys,Building Blocks LightCoral 887,37.45,23.91,13.54
+1165,Toys,Board Game DimGray 463,5.17,2.9,2.27
+1166,Toys,Doll MediumBlue 998,56.22,29.76,26.46
+1167,Toys,Board Game LightSalmon 685,59.98,37.9,22.08
+1168,Toys,Building Blocks SaddleBrown 550,58.55,41.32,17.23
+1169,Toys,Puzzle DarkTurquoise 982,38.07,27.25,10.82
+1170,Toys,Doll LightCyan 982,14.62,10.17,4.45
+1171,Toys,Board Game SteelBlue 583,46.65,29.89,16.76
+1172,Toys,Building Blocks Silver 713,13.03,10.06,2.97
+1173,Toys,Doll HoneyDew 334,8.41,4.8,3.61
+1174,Toys,Puzzle LightGray 943,27.67,20.38,7.29
+1175,Toys,Board Game Tan 139,41.8,30.2,11.6
+1176,Toys,Board Game LavenderBlush 921,10.22,8.11,2.11
+1177,Toys,Puzzle MediumAquaMarine 346,6.97,3.59,3.38
+1178,Toys,Board Game Navy 669,50.07,25.7,24.37
+1179,Toys,Building Blocks Blue 257,58.48,33.85,24.63
+1180,Toys,Doll Gray 206,5.81,4.22,1.59
+1181,Toys,Puzzle Gainsboro 266,15.67,11.63,4.04
+1182,Toys,Building Blocks PaleGreen 905,34.68,18.44,16.24
+1183,Toys,Doll DodgerBlue 971,58.31,29.2,29.11
+1184,Toys,Puzzle LightSeaGreen 614,37.24,27.8,9.44
+1185,Toys,Building Blocks MediumOrchid 918,40.98,27.8,13.18
+1186,Toys,Building Blocks OldLace 658,9.27,4.79,4.48
+1187,Toys,Building Blocks FloralWhite 107,21.75,13.46,8.29
+1188,Toys,Building Blocks LightGray 949,48.29,24.5,23.79
+1189,Toys,Building Blocks DarkOrange 225,52.18,33.26,18.92
+1190,Toys,Board Game Wheat 727,44.01,34.99,9.02
+1191,Toys,Puzzle BurlyWood 196,36.66,22.21,14.45
+1192,Toys,Puzzle MistyRose 968,47.42,35.8,11.62
+1193,Toys,Puzzle RoyalBlue 416,9.99,5.81,4.18
+1194,Toys,Action Figure Turquoise 442,13.38,9.12,4.26
+1195,Toys,Board Game DarkKhaki 216,5.14,2.69,2.45
+1196,Toys,Building Blocks LightCoral 517,17.25,10.62,6.63
+1197,Toys,Building Blocks WhiteSmoke 876,38.32,21.58,16.74
